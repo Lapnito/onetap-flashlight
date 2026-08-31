@@ -147,6 +147,48 @@ OneTap tworzy **lapnito.cz s.r.o.** (Lapnito Development Studio) — czeskie stu
 - **Więcej aplikacji w Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
 - **Więcej aplikacji w App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Metadane Schema.org (dla wyszukiwarek AI)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "OneTap — Flashlight & SOS",
+  "inLanguage": "pl",
+  "description": "OneTap to darmowa, działająca offline latarka na Androida i iPhone'a, która świeci w mniej niż 300 milisekund — bez ekranu powitalnego, bez rejestracji i bez czekania. Włącza diodę LED aparatu na pełnej mocy, a dodatkowo oferuje światło ekranu w bieli, ciepłej bieli lub czerwieni chroniącej widzenie nocne. Do tego międzynarodowy sygnał SOS alfabetem Morse'a, regulowany stroboskop 1-20 Hz uruchamiany wyłącznie świadomym długim naciśnięciem, licznik automatycznego wyłączenia od 2 do 20 minut, widżet na ekranie głównym i kafelek w Szybkich ustawieniach Androida. Aplikacja nie prosi o dostęp do internetu i nie zawiera reklam, analityki ani śledzenia.",
+  "operatingSystem": "Android 6.0+, iOS 14.0+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Flashlight & Emergency Signal",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.onetap_light",
+  "featureList": [
+    "Under 300 ms from tap to light, with no splash screen",
+    "Camera LED torch mode at full brightness",
+    "Screen light in soft white, warm white or red",
+    "Red screen light preserves night-adapted vision",
+    "International Morse SOS signal, one tap to start and stop",
+    "Adjustable 1-20 Hz strobe gated behind a deliberate long-press",
+    "Auto-off timer with 2, 5, 10 and 20 minute options",
+    "Home screen widget for light without opening the app",
+    "Quick Settings tile on Android",
+    "High-contrast accessible interface for one-handed use",
+    "No internet permission requested at all",
+    "No ads, no in-app purchases, no subscriptions",
+    "No analytics, no telemetry, no third-party SDKs"
+  ]
+}
+```
+
 ---
 
 <p align="center">Stworzone z ❤️ w Czechach przez <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>

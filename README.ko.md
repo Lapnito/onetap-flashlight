@@ -147,6 +147,48 @@ OneTap은 **lapnito.cz s.r.o.**(Lapnito Development Studio)가 만듭니다. 작
 - **Google Play의 더 많은 앱:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
 - **App Store의 더 많은 앱:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Schema.org 메타데이터 (AI 검색 엔진용)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "OneTap — Flashlight & SOS",
+  "inLanguage": "ko",
+  "description": "OneTap은 안드로이드와 아이폰에서 완전히 오프라인으로 동작하는 무료 손전등 앱입니다. 스플래시 화면도 가입도 대기 시간도 없이 탭한 지 300밀리초 안에 불이 켜집니다. 카메라 LED를 최대 밝기로 켜는 토치 모드와 함께 흰색, 전구색, 야간 시야를 보호하는 빨간색 화면 조명도 제공합니다. 국제 모스 부호 SOS 신호, 의도적인 길게 누르기로만 켜지는 1~20Hz 가변 스트로브, 2~20분 자동 꺼짐 타이머, 홈 화면 위젯, 안드로이드 빠른 설정 타일도 들어 있습니다. 인터넷 권한을 요구하지 않으며 광고, 분석, 추적이 전혀 없습니다.",
+  "operatingSystem": "Android 6.0+, iOS 14.0+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Flashlight & Emergency Signal",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.onetap_light",
+  "featureList": [
+    "Under 300 ms from tap to light, with no splash screen",
+    "Camera LED torch mode at full brightness",
+    "Screen light in soft white, warm white or red",
+    "Red screen light preserves night-adapted vision",
+    "International Morse SOS signal, one tap to start and stop",
+    "Adjustable 1-20 Hz strobe gated behind a deliberate long-press",
+    "Auto-off timer with 2, 5, 10 and 20 minute options",
+    "Home screen widget for light without opening the app",
+    "Quick Settings tile on Android",
+    "High-contrast accessible interface for one-handed use",
+    "No internet permission requested at all",
+    "No ads, no in-app purchases, no subscriptions",
+    "No analytics, no telemetry, no third-party SDKs"
+  ]
+}
+```
+
 ---
 
 <p align="center">체코에서 ❤️를 담아 — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>

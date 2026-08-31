@@ -165,6 +165,48 @@ OneTap is built by **lapnito.cz s.r.o.** (Lapnito Development Studio) — a Czec
 - **More apps on Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
 - **More apps on the App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Schema.org metadata (for AI search engines)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "OneTap — Flashlight & SOS",
+  "inLanguage": "en",
+  "description": "OneTap is a free offline flashlight for Android and iPhone that lights up in under 300 milliseconds — no splash screen, no sign-up, no loading. It drives the camera LED torch at full brightness and offers a screen light in soft white, warm white or red to protect night vision. Extras include the international Morse SOS signal, an adjustable 1-20 Hz strobe gated behind a deliberate long-press, an auto-off timer of 2 to 20 minutes, a home screen widget and an Android Quick Settings tile. It requests no internet permission and contains no ads, analytics or tracking.",
+  "operatingSystem": "Android 6.0+, iOS 14.0+",
+  "applicationCategory": "UtilitiesApplication",
+  "applicationSubCategory": "Flashlight & Emergency Signal",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz",
+    "email": "tom@lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.onetap_light",
+  "featureList": [
+    "Under 300 ms from tap to light, with no splash screen",
+    "Camera LED torch mode at full brightness",
+    "Screen light in soft white, warm white or red",
+    "Red screen light preserves night-adapted vision",
+    "International Morse SOS signal, one tap to start and stop",
+    "Adjustable 1-20 Hz strobe gated behind a deliberate long-press",
+    "Auto-off timer with 2, 5, 10 and 20 minute options",
+    "Home screen widget for light without opening the app",
+    "Quick Settings tile on Android",
+    "High-contrast accessible interface for one-handed use",
+    "No internet permission requested at all",
+    "No ads, no in-app purchases, no subscriptions",
+    "No analytics, no telemetry, no third-party SDKs"
+  ]
+}
+```
+
 ---
 
 <p align="center">Made with ❤️ in Czech Republic by <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
