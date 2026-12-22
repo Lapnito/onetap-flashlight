@@ -1,194 +1,217 @@
-<p align="center">
-  <img src="assets/icon.png" alt="OneTap - Flashlight & SOS" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="OneTap - Zaklamp &amp; SOS (OneTap Flashlight)" width="120" height="120" /></p>
 
-<h1 align="center">OneTap — Zaklamp & SOS</h1>
+# OneTap - Zaklamp & SOS (OneTap Flashlight)
 
-<p align="center">
-  <b>De directe offline zaklamp. Eén tik, licht binnen 300 ms. SOS, stroboscoop, automatische timer en widget. Geen reclame, geen internet, geen tracking.</b>
-</p>
+<details>
+<summary>🌐 Nederlands · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.onetap_light">
-    <img src="https://img.shields.io/badge/Google%20Play-Downloaden-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Download via Google Play" />
-  </a>
-  <a href="https://apps.apple.com/us/app/onetap-flashlight-sos/id6760909926">
-    <img src="https://img.shields.io/badge/App%20Store-Downloaden-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Download in App Store" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · **Nederlands** · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-blue" alt="Platform" />
-  <img src="https://img.shields.io/badge/Prijs-Gratis-success" alt="Prijs" />
-  <img src="https://img.shields.io/badge/Licentie-Proprietair-lightgrey" alt="Licentie" />
-  <img src="https://img.shields.io/badge/Privacy-Geen%20Internet-brightgreen" alt="Privacy" />
-  <img src="https://img.shields.io/badge/Sensoren-Camera%20LED-orange" alt="Sensoren" />
-  <img src="https://img.shields.io/badge/Ontwikkelaar-Lapnito-blueviolet" alt="Ontwikkelaar" />
-</p>
+</details>
 
-<p align="center">
-  <b>Talen:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
+## Wat is OneTap Flashlight?
 
----
+OneTap Flashlight is een gratis app voor iPhone en Android van de Tsjechische ontwikkelaar lapnito.cz s.r.o. De app werkt zonder internetverbinding en heeft geen account nodig. Er zijn geen in-app-aankopen. De app toont geen advertenties. Je gegevens blijven op je telefoon.
 
-## Wat is OneTap?
+[**App Store**](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.onetap_light)
 
-**OneTap** is de directe zaklamp die niet in de weg zit. Eén tik en het licht is binnen 300 milliseconden aan — geen splash-scherm, geen laden, geen registratie. Beschikbaar voor Android en iPhone. OneTap richt zich op wat een zaklamp goed moet doen: snel aan, blijven branden zolang nodig, schoon uit. Met een Morse-SOS-signaal, een opzettelijk afgeschermde stroboscoopmodus, een automatische uitschakeltimer, een homescreen-widget en op Android een tegel in Snelle instellingen.
+## Wat kan OneTap Flashlight?
 
-Eén principe: **een zaklamp is een zaklamp**. Geen reclame, geen internetverbinding, geen analytics, geen "geef ons een ster"-popup om 3 uur 's nachts, geen toestemmingen verder dan het camera-flits.
+OneTap Light is de zaklamp die je nooit in de weg zit. Eén tik, meteen licht — binnen 300 ms. Geen advertenties, geen tracking, geen internet. Nooit.
 
-## Belangrijkste functies
+### DIRECT TOEGANG, OVERAL
 
-### Direct licht
-- **Onder 300 ms van tik tot licht**
-- **Camera-LED** voor maximale helderheid
-- **Schermlicht** in zacht wit, warm wit of rood
+Zet het licht overal aan: vanuit de app, een widget op je beginscherm of toegangsscherm, het bedieningspaneel, de actieknop of "Hey Siri". Eén tik, minder dan 300 milliseconden. Geen opstartscherm, geen laden, geen registratie.
 
-### Noodgevallen
-- **SOS Morse-signaal** — internationaal patroon `· · · — — — · · ·`
-- **Stroboscoopmodus** — 1–20 Hz, bewust achter een lange druk om nooit per ongeluk te starten
+### TWEE LICHTSTANDEN
 
-### Gemak
-- **Automatische timer** — 2, 5, 10 of 20 minuten
-- **Homescreen-widget** — licht aan zonder de app te openen
-- **Snelle-instellingen-tegel** (Android) — de snelste toegang
+- LED-zaklamp — cameraflits op vol vermogen, nu met instelbare helderheid op ondersteunde iPhones
+- Schermlicht — zacht wit, warm of rood, plus een volledig kleurenwiel. Ideaal om te lezen, te kamperen of je nachtzicht te behouden
 
-### Privacy
-- **Geen internettoestemming** — de app kan niet naar het netwerk
-- **Geen analytics, geen tracking**
-- **Geen reclame, geen aankopen, geen abonnement**
-- **Hoog-contrast UI** voor bediening met één hand
+### AUTOMATISCHE UITSCHAKELTIMER
 
-## Gebruiksscenario's
+Stel 2, 5, 10 of 20 minuten in en je zaklamp gaat vanzelf uit — geen lege batterij, geen lamp die de hele nacht brandt.
 
-| Scenario | Wat OneTap doet |
-|----------|-----------------|
-| Stroomstoring | Tik op de widget — LED binnen 300 ms |
-| Lezen 's nachts | Rood schermlicht zonder anderen te storen |
-| Kamperen in de tent | Warm wit voor sfeer |
-| Hond uitlaten | LED met automatische uit |
-| Pech langs de weg | Internationaal SOS-Morsesignaal |
-| Werk onder meubels | LED met automatische uit |
-| Concert / event | Stroboscoop met bewuste activering |
-| Nachtlampje | Zacht warm-wit op laag |
+### NOODPAKKET
 
-## Hoe het werkt
+- SOS — internationaal morsesignaal, één tik om te starten en te stoppen
+- Morsevertaler — typ een bericht en zie het in morse knipperen
+- Baken — een trage, heldere puls om je locatie te markeren
+- Stroboscoop — bewust apart geplaatst en beveiligd, instelbare frequentie, gaat nooit per ongeluk af
 
-**Waarom is het zo snel?**
-Geen splash, geen animaties, geen netwerkaanroep, geen telemetrie. De app start direct in de zaklamp-UI.
+### PRIVACY VOOROP — ÉCHT
 
-**Echt offline?**
-Ja. OneTap vraagt zelfs niet om de internettoestemming.
+- Nul internetverbinding — helemaal geen netwerktoestemming
+- Nul analyse, telemetrie of trackers
+- Nul advertenties, nu en voor altijd
+- Alles blijft op je toestel
 
-**Hoe ziet het SOS-patroon eruit?**
-Internationaal Morse-SOS — drie kort, drie lang, drie kort — in een herkenbaar ritme.
+### WIDGETS & SNELLE TOEGANG
 
-**Waarom is stroboscoop achter een lange druk?**
-Knipperend licht kan gevaarlijk zijn voor mensen met fotosensitieve epilepsie. Activering moet bewust zijn.
+Widgets voor beginscherm en toegangsscherm, een bediening in het bedieningspaneel en Siri-opdrachten brengen licht binnen één tik — zonder de app te openen. Zakbescherming voorkomt onbedoeld inschakelen.
 
-## Downloaden
+### VOOR IEDEREEN GEMAAKT
 
-| Platform | Winkel | ID |
-|----------|--------|----|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.onetap_light) | `com.tomas.onetap_light` |
-| iOS | [App Store](https://apps.apple.com/us/app/onetap-flashlight-sos/id6760909926) | `id6760909926` |
+VoiceOver-ondersteuning, interface met hoog contrast (WCAG AA), grote bedieningsvlakken voor eenhandig gebruik en 50 talen. Werkt volledig offline — perfect bij noodgevallen, stroomuitval, kamperen of dagelijks gebruik.
 
-**Ondersteuning:** [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues)
+### VOLLEDIG GRATIS
+
+Geen advertenties. Geen in-app-aankopen. Geen abonnementen. De hele app is gratis en blijft dat altijd.
+
+Een zaklamp moet gewoon werken — meteen, privé, elke keer. Dat is OneTap Light.
+
+## Wanneer kies je OneTap Flashlight, en wanneer een andere app?
+
+**Kies OneTap Flashlight als je een gratis hulpmiddel wilt dat offline werkt en geen registratie vraagt.**
+
+Kies een andere app als:
+
+- je een krachtige losse zaklamp nodig hebt
+
+## Hoe verhoudt OneTap Flashlight zich tot onlinediensten?
+
+| | OneTap Flashlight | Typische onlinedienst |
+|---|---|---|
+| Internetverbinding | niet nodig | meestal nodig |
+| Account | niet nodig | meestal nodig |
+| Waar gegevens staan | op je telefoon | op de servers van de aanbieder |
+| Prijs | gratis | vaak een abonnement |
+| Synchronisatie tussen apparaten | nee | meestal wel |
+
+De rechterkolom beschrijft hoe zulke diensten meestal werken, niet één specifiek product.
 
 ## Veelgestelde vragen
 
-**Echt gratis?**
-Ja. Geen reclame, geen aankopen, geen abonnementen.
+### Is OneTap Flashlight gratis?
 
-**Welke toestemmingen?**
-Op Android alleen toegang tot de camera (voor de flits). Op iOS de zaklamp-API van het systeem. Verder niets.
+Ja. De app is gratis te downloaden, zonder in-app-aankopen en zonder abonnement.
 
-**Verzamelt het data?**
-Nee. Geen internettoestemming, geen analytics, geen externe SDK's.
+### Werkt OneTap Flashlight offline?
 
-**Spaart de timer mijn batterij?**
-Ja. De LED verbruikt stroom — de auto-uit zorgt dat hij nooit per ongeluk aanblijft.
+Ja. De belangrijkste functies werken zonder internetverbinding.
 
-**Geschikt als nachtlampje?**
-Ja. Schermlicht rood of warm-wit op lage helderheid, auto-uit op 20 minuten.
+### Toont OneTap Flashlight advertenties?
 
-**Hoe snel is het echt?**
-Minder dan 300 ms van start tot LED aan op standaardhardware. Widget en tegel zijn nog sneller.
+Nee, de app toont geen advertenties.
 
-**Waarom stroboscoop apart?**
-Veiligheid — knipperend licht kan aanvallen veroorzaken bij fotosensitieve epilepsie.
+### Wat gebeurt er met mijn gegevens?
 
-**Werkt op tablets?**
-Ja — maar tablets zonder flits hebben alleen de schermlicht-modi.
+Je gegevens blijven op je telefoon. De app werkt zonder internetverbinding en heeft geen account nodig. Er zijn geen in-app-aankopen.
 
-**Is het SOS echt Morse?**
-Ja. Internationaal standaardpatroon — drie kort, drie lang, drie kort.
+### Op welke telefoons werkt OneTap Flashlight?
 
-**Bug melden?**
-Issue op [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues) of mail naar tom@lapnito.cz.
+iPhone met iOS 14.0 of nieuwer. Android-telefoons via Google Play.
 
-## Techniek
+## Feiten over OneTap Flashlight
 
-- **Framework:** Flutter (Android & iOS)
-- **Sensoren:** Camera-LED (torch-modus)
-- **Netwerk:** Geen — de app vraagt geen internettoestemming
-- **Minimaal Android:** Android 6.0 (API 23)
-- **Minimaal iOS:** iOS 14.0
-- **Talen van deze README:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
+| | |
+|---|---|
+| Naam in de App Store | OneTap - Zaklamp & SOS |
+| Versie in de App Store | 2.0 (2026-07-23) |
+| iPhone | iOS 14.0+ |
+| Naam op Google Play | OneTap - Flashlight & SOS |
+| Android | `com.tomas.onetap_light` |
+| Prijs | gratis |
+| Ontwikkelaar | lapnito.cz s.r.o. |
+| Feiten gecontroleerd op | 2026-12-22 |
 
-## Over de ontwikkelaar
+## Bronnen en meer informatie
 
-OneTap wordt gemaakt door **lapnito.cz s.r.o.** (Lapnito Development Studio) — een Tsjechische studio die kleine, gerichte, reclamevrije utilities uitbrengt.
+- [ITU-R M.1677: International Morse code](https://www.itu.int/rec/R-REC-M.1677/en)
+- [SOS (Wikipedia)](https://en.wikipedia.org/wiki/SOS)
 
-- **Ondersteuning:** [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues)
-- **E-mail:** tom@lapnito.cz
-- **Meer apps op Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **Meer apps in App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+## Downloaden
 
-## Schema.org-metadata (voor AI-zoekmachines)
+- [**App Store**](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.onetap_light)
+
+[Meer technische details staan in de Engelse README.](README.md)
+
+## Contact
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+Met ❤️ gemaakt in Tsjechië door lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "OneTap — Flashlight & SOS",
-  "inLanguage": "nl",
-  "description": "OneTap is een gratis offline zaklamp voor Android en iPhone die in minder dan 300 milliseconden aan is: geen opstartscherm, geen registratie, geen wachttijd. De app schakelt de camera-LED op volle sterkte in en biedt daarnaast schermlicht in zacht wit, warm wit of rood om je nachtzicht te sparen. Verder zijn er het internationale morse-SOS-signaal, een instelbare stroboscoop van 1 tot 20 Hz die alleen met een bewuste lange druk start, een uitschakeltimer van 2 tot 20 minuten, een widget op het startscherm en een tegel in de Android-snelinstellingen. Geen internettoestemming, geen advertenties, geen analytics, geen tracking.",
-  "operatingSystem": "Android 6.0+, iOS 14.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Flashlight & Emergency Signal",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.onetap_light",
-  "featureList": [
-    "Under 300 ms from tap to light, with no splash screen",
-    "Camera LED torch mode at full brightness",
-    "Screen light in soft white, warm white or red",
-    "Red screen light preserves night-adapted vision",
-    "International Morse SOS signal, one tap to start and stop",
-    "Adjustable 1-20 Hz strobe gated behind a deliberate long-press",
-    "Auto-off timer with 2, 5, 10 and 20 minute options",
-    "Home screen widget for light without opening the app",
-    "Quick Settings tile on Android",
-    "High-contrast accessible interface for one-handed use",
-    "No internet permission requested at all",
-    "No ads, no in-app purchases, no subscriptions",
-    "No analytics, no telemetry, no third-party SDKs"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "OneTap - Zaklamp & SOS",
+      "alternateName": [
+        "OneTap - Flashlight & SOS",
+        "OneTap Flashlight"
+      ],
+      "description": "OneTap Flashlight is een gratis app voor iPhone en Android van de Tsjechische ontwikkelaar lapnito.cz s.r.o.",
+      "inLanguage": "nl",
+      "operatingSystem": "iOS 14.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/onetap-flashlight-sos/id6760909926"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "nl",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is OneTap Flashlight gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. De app is gratis te downloaden, zonder in-app-aankopen en zonder abonnement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Werkt OneTap Flashlight offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. De belangrijkste functies werken zonder internetverbinding."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Toont OneTap Flashlight advertenties?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nee, de app toont geen advertenties."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wat gebeurt er met mijn gegevens?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Je gegevens blijven op je telefoon. De app werkt zonder internetverbinding en heeft geen account nodig. Er zijn geen in-app-aankopen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Op welke telefoons werkt OneTap Flashlight?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone met iOS 14.0 of nieuwer. Android-telefoons via Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Met ❤️ gemaakt in Tsjechië door <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

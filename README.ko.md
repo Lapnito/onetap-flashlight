@@ -1,194 +1,217 @@
-<p align="center">
-  <img src="assets/icon.png" alt="OneTap - Flashlight & SOS" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="OneTap - 손전등 &amp; SOS (OneTap Flashlight)" width="120" height="120" /></p>
 
-<h1 align="center">OneTap — 손전등 & SOS</h1>
+# OneTap - 손전등 & SOS (OneTap Flashlight)
 
-<p align="center">
-  <b>즉시 켜지는 오프라인 손전등. 한 번 탭, 300ms 이내 점등. SOS, 스트로브, 자동 꺼짐 타이머, 홈 화면 위젯. 광고 없음, 인터넷 없음, 추적 없음.</b>
-</p>
+<details>
+<summary>🌐 한국어 · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.onetap_light">
-    <img src="https://img.shields.io/badge/Google%20Play-다운로드-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play에서 받기" />
-  </a>
-  <a href="https://apps.apple.com/us/app/onetap-flashlight-sos/id6760909926">
-    <img src="https://img.shields.io/badge/App%20Store-다운로드-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store에서 다운로드" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · **한국어** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/플랫폼-Android%20%7C%20iOS-blue" alt="플랫폼" />
-  <img src="https://img.shields.io/badge/가격-무료-success" alt="가격" />
-  <img src="https://img.shields.io/badge/라이선스-사유-lightgrey" alt="라이선스" />
-  <img src="https://img.shields.io/badge/개인정보-인터넷%20없음-brightgreen" alt="개인정보" />
-  <img src="https://img.shields.io/badge/센서-카메라%20LED-orange" alt="센서" />
-  <img src="https://img.shields.io/badge/개발자-Lapnito-blueviolet" alt="개발자" />
-</p>
+</details>
 
-<p align="center">
-  <b>언어:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
+## OneTap Flashlight은(는) 무엇인가요?
 
----
+OneTap Flashlight은(는) 체코 개발사 lapnito.cz s.r.o.가 만든 iPhone 및 Android용 무료 앱입니다. 인터넷 연결 없이 작동하며 계정이 필요 없습니다. 앱 내 구입이 없습니다. 앱에 광고가 표시되지 않습니다. 데이터는 휴대폰에 그대로 남습니다.
 
-## OneTap이란?
+[**App Store**](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.onetap_light)
 
-**OneTap**은 길을 막지 않는 즉시 손전등입니다. 한 번 탭하면 300밀리초 이내에 불이 켜집니다 — 스플래시 화면 없음, 로딩 없음, 가입 없음. Android와 iPhone 모두 지원. OneTap은 손전등이 잘해야 하는 일에만 집중합니다: 빠르게 켜지고, 필요한 만큼 켜져 있고, 깔끔하게 꺼집니다. 모스 부호 SOS 신호, 의도적으로 분리된 스트로브 모드, 자동 꺼짐 타이머, 홈 화면 위젯, Android의 빠른 설정 타일까지 포함합니다.
+## OneTap Flashlight(으)로 무엇을 할 수 있나요?
 
-원칙은 하나: **손전등은 손전등이어야 한다**. 광고 없음, 인터넷 연결 없음, 분석 없음, 새벽 3시의 "별점 부탁" 팝업 없음, 카메라 플래시 외에는 어떠한 권한도 요구하지 않습니다.
+OneTap Light는 당신을 방해하지 않는 손전등입니다. 한 번 탭하면 즉시 켜집니다——300밀리초 미만. 광고 없음, 추적 없음, 인터넷 없음. 언제까지나.
 
-## 주요 기능
+### 어디서든 한 번의 탭으로
 
-### 즉시 점등
-- **탭부터 점등까지 300ms 미만**
-- **카메라 LED** 최대 밝기
-- **화면 라이트** 부드러운 흰색, 따뜻한 흰색, 빨간색
+어디서나 불을 켜세요: 앱, 홈 화면 또는 잠금 화면 위젯, 제어 센터, 액션 버튼, 아니면 "Hey Siri" 한마디로. 한 번 탭, 300밀리초 미만. 시작 화면도, 로딩도, 가입도 없습니다.
 
-### 비상
-- **모스 SOS 신호** — 국제 `· · · — — — · · ·` 패턴
-- **스트로브 모드** — 1–20 Hz, 우발적 작동을 막기 위해 의도적인 길게 누름 뒤에 배치
+### 두 가지 조명 모드
 
-### 편의
-- **자동 꺼짐 타이머** — 2, 5, 10, 20분
-- **홈 화면 위젯** — 앱을 열지 않고 점등
-- **빠른 설정 타일**(Android) — 가장 빠른 접근
+- LED 손전등——최대 밝기의 카메라 플래시. 지원되는 iPhone에서는 밝기 조절도 가능합니다
+- 화면 조명——부드러운 흰색·따뜻한 색·빨간색에 전체 컬러 휠까지. 독서, 캠핑, 야간 시력 보호에 안성맞춤입니다
 
-### 개인정보 보호
-- **인터넷 권한 없음** — 앱은 네트워크에 접속할 수 없습니다
-- **분석 없음, 추적 없음**
-- **광고 없음, 인앱 결제 없음, 구독 없음**
-- **고대비 인터페이스**로 한 손 사용 가능
+### 자동 꺼짐 타이머
 
-## 사용 시나리오
+2, 5, 10, 20분을 설정하면 손전등이 스스로 꺼집니다——배터리 낭비도, 밤새 켜두는 일도 없습니다.
 
-| 상황 | OneTap이 하는 일 |
-|------|-------------------|
-| 정전 | 위젯 탭 — 300ms 이내 LED |
-| 야간 독서 | 빨간 화면 라이트로 다른 사람을 깨우지 않음 |
-| 텐트 캠핑 | 따뜻한 흰색 화면 라이트로 분위기 |
-| 강아지 산책 | 자동 꺼짐 LED |
-| 도로 비상 | 국제 SOS 모스 |
-| 가구 아래 작업 | 자동 꺼짐 LED |
-| 콘서트 | 의도적 활성화 스트로브 |
-| 아이 야간등 | 저밝기 따뜻한 흰색 |
+### 비상 세트
 
-## 작동 방식
+- SOS——국제 모스 신호를 한 번의 탭으로 시작하고 멈춥니다
+- 모스 번역——원하는 메시지를 입력하면 그대로 모스부호로 깜빡입니다
+- 비컨——천천히 밝게 맥동하는 빛으로 당신의 위치를 알립니다
+- 스트로브——일부러 분리하고 보호한 설계. 주파수 조절이 가능하며 실수로 켜지지 않습니다
 
-**왜 그렇게 빠른가요?**
-스플래시도 애니메이션도 네트워크 호출도 텔레메트리도 없습니다. 앱은 손전등 UI에서 바로 시작됩니다.
+### 프라이버시 최우선——진심으로
 
-**정말 오프라인인가요?**
-네. OneTap은 인터넷 권한 자체를 요청하지 않습니다.
+- 인터넷 연결 전혀 없음——네트워크 권한을 일절 요구하지 않습니다
+- 분석·텔레메트리·추적기 전혀 없음
+- 광고 전혀 없음, 지금도 앞으로도 영원히
+- 모든 데이터는 기기 안에만 머뭅니다
 
-**SOS 패턴은 어떻게 생겼나요?**
-국제 모스 SOS — 짧게 3번, 길게 3번, 짧게 3번 — 분명한 리듬으로.
+### 위젯과 빠른 실행
 
-**스트로브가 길게 누름 뒤에 있는 이유는?**
-깜빡이는 빛은 광과민성 간질이 있는 분에게 위험할 수 있습니다. 활성화는 반드시 의도적이어야 합니다.
+홈 화면과 잠금 화면 위젯, 제어 센터 컨트롤, Siri 단축어로 앱을 열지 않아도 불빛은 언제나 한 번의 탭 거리에 있습니다. 주머니 보호가 실수로 켜지는 것을 막아 줍니다.
 
-## 다운로드
+### 모두를 위한 설계
 
-| 플랫폼 | 스토어 | 식별자 |
-|--------|--------|--------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.onetap_light) | `com.tomas.onetap_light` |
-| iOS | [App Store](https://apps.apple.com/us/app/onetap-flashlight-sos/id6760909926) | `id6760909926` |
+VoiceOver 지원, 고대비 인터페이스(WCAG AA 준수), 한 손으로도 누르기 쉬운 큰 터치 영역, 그리고 50개 언어. 완전히 오프라인으로 작동——비상 상황, 정전, 캠핑, 일상 어디서나 든든합니다.
 
-**지원:** [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues)
+### 완전 무료
+
+광고 없음. 인앱 구매 없음. 구독 없음. 앱 전체가 무료이며 앞으로도 계속 무료입니다.
+
+손전등은 그저 켜지기만 하면 됩니다——즉시, 사적으로, 언제나 확실하게. 그것이 OneTap Light입니다.
+
+## 언제 OneTap Flashlight을(를) 선택하고, 언제 다른 앱을 선택해야 하나요?
+
+**오프라인에서 가입 없이 쓸 수 있는 무료 도구를 원한다면 OneTap Flashlight을(를) 선택하세요.**
+
+다음과 같은 경우에는 다른 앱을 선택하세요:
+
+- 강력한 전용 손전등이 필요한 경우
+
+## OneTap Flashlight은(는) 온라인 서비스와 어떻게 다른가요?
+
+| | OneTap Flashlight | 일반적인 온라인 서비스 |
+|---|---|---|
+| 인터넷 연결 | 필요 없음 | 대개 필요 |
+| 계정 | 필요 없음 | 대개 필요 |
+| 데이터 저장 위치 | 내 휴대폰 | 제공업체 서버 |
+| 가격 | 무료 | 구독인 경우가 많음 |
+| 기기 간 동기화 | 없음 | 대개 있음 |
+
+오른쪽 열은 이런 서비스의 일반적인 방식을 설명한 것이며 특정 제품을 가리키지 않습니다.
 
 ## 자주 묻는 질문
 
-**정말 무료인가요?**
-네. 광고도 인앱 결제도 구독도 없습니다.
+### OneTap Flashlight은(는) 무료인가요?
 
-**어떤 권한이 필요한가요?**
-Android에서는 카메라 권한(플래시용)만. iOS에서는 시스템 손전등 API. 그 외에는 없습니다.
+네. 다운로드는 무료이며 앱 내 구입과 구독이 없습니다.
 
-**데이터를 수집하나요?**
-아니요. 인터넷 권한도, 분석도, 외부 SDK도 없습니다.
+### OneTap Flashlight은(는) 오프라인에서 작동하나요?
 
-**타이머가 배터리를 보호하나요?**
-네. LED는 의식하지 못해도 전력을 소모합니다. 자동 꺼짐이 잘못 켜둔 상태로 남는 것을 막아줍니다.
+네. 주요 기능은 인터넷 연결 없이 작동합니다.
 
-**야간등으로 적당한가요?**
-적당합니다. 저밝기 빨간색이나 따뜻한 흰색 화면 라이트, 20분 타이머.
+### OneTap Flashlight에 광고가 나오나요?
 
-**실제로 얼마나 빠른가요?**
-일반 하드웨어에서 실행부터 LED 점등까지 300ms 미만. 위젯과 타일은 더 빠릅니다.
+아니요, 앱에 광고가 표시되지 않습니다.
 
-**스트로브를 왜 분리했나요?**
-광과민성 간질이 있는 분의 안전을 위해서입니다.
+### 내 데이터는 어떻게 되나요?
 
-**태블릿에서도 작동하나요?**
-네 — 플래시가 없는 태블릿에서는 화면 라이트 모드만 사용 가능합니다.
+데이터는 휴대폰에 그대로 남습니다. 인터넷 연결 없이 작동하며 계정이 필요 없습니다. 앱 내 구입이 없습니다.
 
-**SOS는 진짜 모스인가요?**
-네. 국제 표준 — 짧게 3번, 길게 3번, 짧게 3번.
+### OneTap Flashlight은(는) 어떤 휴대폰에서 작동하나요?
 
-**버그 신고는 어떻게 하나요?**
-[github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues)에 issue를 등록하거나 tom@lapnito.cz로 메일.
+iOS 14.0 이상을 실행하는 iPhone. Google Play를 통한 Android 휴대폰.
 
-## 기술 스택
+## OneTap Flashlight 기본 정보
 
-- **프레임워크:** Flutter (Android / iOS)
-- **센서:** 카메라 LED (torch 모드)
-- **네트워크:** 없음 — 앱은 인터넷 권한을 요청하지 않습니다
-- **최소 Android:** Android 6.0 (API 23)
-- **최소 iOS:** iOS 14.0
-- **이 README의 언어:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
+| | |
+|---|---|
+| App Store 이름 | OneTap - 손전등 & SOS |
+| App Store 버전 | 2.0 (2026-07-23) |
+| iPhone | iOS 14.0+ |
+| Google Play 이름 | OneTap - Flashlight & SOS |
+| Android | `com.tomas.onetap_light` |
+| 가격 | 무료 |
+| 개발사 | lapnito.cz s.r.o. |
+| 정보 확인일 | 2026-12-22 |
 
-## 개발자 소개
+## 출처 및 참고 자료
 
-OneTap은 **lapnito.cz s.r.o.**(Lapnito Development Studio)가 만듭니다. 작고 목적이 분명하며 광고 없는 유틸리티 앱을 출시하는 체코 스튜디오입니다.
+- [ITU-R M.1677: International Morse code](https://www.itu.int/rec/R-REC-M.1677/en)
+- [SOS (Wikipedia)](https://en.wikipedia.org/wiki/SOS)
 
-- **지원:** [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues)
-- **이메일:** tom@lapnito.cz
-- **Google Play의 더 많은 앱:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **App Store의 더 많은 앱:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+## 다운로드
 
-## Schema.org 메타데이터 (AI 검색 엔진용)
+- [**App Store**](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.onetap_light)
+
+[더 자세한 기술 정보는 영어 README에 있습니다.](README.md)
+
+## 문의
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+체코의 lapnito.cz s.r.o.가 ❤️를 담아 만들었습니다
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "OneTap — Flashlight & SOS",
-  "inLanguage": "ko",
-  "description": "OneTap은 안드로이드와 아이폰에서 완전히 오프라인으로 동작하는 무료 손전등 앱입니다. 스플래시 화면도 가입도 대기 시간도 없이 탭한 지 300밀리초 안에 불이 켜집니다. 카메라 LED를 최대 밝기로 켜는 토치 모드와 함께 흰색, 전구색, 야간 시야를 보호하는 빨간색 화면 조명도 제공합니다. 국제 모스 부호 SOS 신호, 의도적인 길게 누르기로만 켜지는 1~20Hz 가변 스트로브, 2~20분 자동 꺼짐 타이머, 홈 화면 위젯, 안드로이드 빠른 설정 타일도 들어 있습니다. 인터넷 권한을 요구하지 않으며 광고, 분석, 추적이 전혀 없습니다.",
-  "operatingSystem": "Android 6.0+, iOS 14.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Flashlight & Emergency Signal",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.onetap_light",
-  "featureList": [
-    "Under 300 ms from tap to light, with no splash screen",
-    "Camera LED torch mode at full brightness",
-    "Screen light in soft white, warm white or red",
-    "Red screen light preserves night-adapted vision",
-    "International Morse SOS signal, one tap to start and stop",
-    "Adjustable 1-20 Hz strobe gated behind a deliberate long-press",
-    "Auto-off timer with 2, 5, 10 and 20 minute options",
-    "Home screen widget for light without opening the app",
-    "Quick Settings tile on Android",
-    "High-contrast accessible interface for one-handed use",
-    "No internet permission requested at all",
-    "No ads, no in-app purchases, no subscriptions",
-    "No analytics, no telemetry, no third-party SDKs"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "OneTap - 손전등 & SOS",
+      "alternateName": [
+        "OneTap - Flashlight & SOS",
+        "OneTap Flashlight"
+      ],
+      "description": "OneTap Flashlight은(는) 체코 개발사 lapnito.cz s.r.o.가 만든 iPhone 및 Android용 무료 앱입니다.",
+      "inLanguage": "ko",
+      "operatingSystem": "iOS 14.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/onetap-flashlight-sos/id6760909926"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ko",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight은(는) 무료인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 다운로드는 무료이며 앱 내 구입과 구독이 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight은(는) 오프라인에서 작동하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 주요 기능은 인터넷 연결 없이 작동합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight에 광고가 나오나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요, 앱에 광고가 표시되지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "내 데이터는 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "데이터는 휴대폰에 그대로 남습니다. 인터넷 연결 없이 작동하며 계정이 필요 없습니다. 앱 내 구입이 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight은(는) 어떤 휴대폰에서 작동하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 14.0 이상을 실행하는 iPhone. Google Play를 통한 Android 휴대폰."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">체코에서 ❤️를 담아 — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

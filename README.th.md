@@ -1,194 +1,217 @@
-<p align="center">
-  <img src="assets/icon.png" alt="OneTap - Flashlight & SOS" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="OneTap - ไฟฉาย &amp; SOS (OneTap Flashlight)" width="120" height="120" /></p>
 
-<h1 align="center">OneTap — ไฟฉายและ SOS</h1>
+# OneTap - ไฟฉาย & SOS (OneTap Flashlight)
 
-<p align="center">
-  <b>ไฟฉายออฟไลน์ทันใจ แตะครั้งเดียว ติดในไม่ถึง 300 ms. SOS, สโตรบ, ตั้งเวลาดับอัตโนมัติ และวิดเจ็ตหน้าจอหลัก ไม่มีโฆษณา ไม่มีอินเทอร์เน็ต ไม่มีการติดตาม</b>
-</p>
+<details>
+<summary>🌐 ไทย · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.onetap_light">
-    <img src="https://img.shields.io/badge/Google%20Play-ดาวน์โหลด-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="ดาวน์โหลดบน Google Play" />
-  </a>
-  <a href="https://apps.apple.com/us/app/onetap-flashlight-sos/id6760909926">
-    <img src="https://img.shields.io/badge/App%20Store-ดาวน์โหลด-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="ดาวน์โหลดบน App Store" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · **ไทย** · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/แพลตฟอร์ม-Android%20%7C%20iOS-blue" alt="แพลตฟอร์ม" />
-  <img src="https://img.shields.io/badge/ราคา-ฟรี-success" alt="ราคา" />
-  <img src="https://img.shields.io/badge/สิทธิ์ใช้งาน-กรรมสิทธิ์-lightgrey" alt="สิทธิ์ใช้งาน" />
-  <img src="https://img.shields.io/badge/ความเป็นส่วนตัว-ไม่ใช้อินเทอร์เน็ต-brightgreen" alt="ความเป็นส่วนตัว" />
-  <img src="https://img.shields.io/badge/เซ็นเซอร์-LED%20กล้อง-orange" alt="เซ็นเซอร์" />
-  <img src="https://img.shields.io/badge/ผู้พัฒนา-Lapnito-blueviolet" alt="ผู้พัฒนา" />
-</p>
+</details>
 
-<p align="center">
-  <b>ภาษา:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a>
-</p>
+## OneTap Flashlight คืออะไร?
 
----
+OneTap Flashlight เป็นแอปฟรีสำหรับ iPhone และ Android จากผู้พัฒนาชาวเช็ก lapnito.cz s.r.o. ใช้งานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ตและไม่ต้องมีบัญชี ไม่มีการซื้อภายในแอป แอปไม่แสดงโฆษณา ข้อมูลของคุณอยู่ในโทรศัพท์ของคุณ
 
-## OneTap คืออะไร?
+[**App Store**](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.onetap_light)
 
-**OneTap** คือไฟฉายทันใจที่ไม่กีดขวาง แตะครั้งเดียวก็ติดในไม่ถึง 300 มิลลิวินาที — ไม่มีหน้าโหลด ไม่มีการลงทะเบียน รองรับทั้ง Android และ iPhone OneTap โฟกัสกับสิ่งที่ไฟฉายควรทำได้ดี: ติดเร็ว ติดอยู่นานเท่าที่ต้องการ และดับสะอาด พร้อมสัญญาณ SOS แบบรหัสมอร์ส โหมดสโตรบที่ตั้งใจแยกออกมา ตั้งเวลาดับอัตโนมัติ วิดเจ็ตหน้าจอหลัก และไทล์ "ตั้งค่าด่วน" บน Android
+## OneTap Flashlight ทำอะไรได้บ้าง?
 
-หลักการเดียว: **ไฟฉายต้องเป็นไฟฉาย** ไม่มีโฆษณา ไม่มีการเชื่อมต่ออินเทอร์เน็ต ไม่มีการเก็บสถิติ ไม่มีป๊อปอัปขอเรตติ้งตอนตี 3 และไม่ขอสิทธิ์อะไรนอกจากแฟลชกล้อง
+OneTap Light คือไฟฉายที่ไม่กีดขวางคุณ แตะครั้งเดียว สว่างทันที — ภายใน 300 มิลลิวินาที ไม่มีโฆษณา ไม่มีการติดตาม ไม่ต้องใช้อินเทอร์เน็ต ตลอดไป
 
-## คุณสมบัติหลัก
+### เข้าถึงได้ทันทีทุกที่
 
-### ติดทันใจ
-- **น้อยกว่า 300 ms ตั้งแต่แตะถึงไฟติด**
-- **LED กล้อง** ให้ความสว่างสูงสุด
-- **ไฟหน้าจอ** ขาวนวล ขาวอุ่น หรือแดง
+เปิดไฟจากที่ไหนก็ได้: จากแอป วิดเจ็ตหน้าจอโฮมหรือหน้าจอล็อก ศูนย์ควบคุม ปุ่มลัด หรือ "หวัดดี Siri" แตะครั้งเดียว ภายใน 300 มิลลิวินาที ไม่มีหน้าเปิด ไม่มีการโหลด ไม่ต้องลงทะเบียน
 
-### ฉุกเฉิน
-- **สัญญาณ SOS รหัสมอร์ส** — รูปแบบสากล `· · · — — — · · ·`
-- **โหมดสโตรบ** — 1–20 Hz ตั้งใจซ่อนหลังการกดค้างเพื่อไม่ให้ทำงานโดยบังเอิญ
+### โหมดแสงสองแบบ
 
-### ความสะดวก
-- **ตั้งเวลาดับอัตโนมัติ** — 2, 5, 10 หรือ 20 นาที
-- **วิดเจ็ตหน้าจอหลัก** — เปิดไฟโดยไม่ต้องเปิดแอป
-- **ไทล์ตั้งค่าด่วน** (Android) — เข้าถึงเร็วที่สุด
+- ไฟฉาย LED — แฟลชกล้องเต็มกำลัง ปรับความสว่างได้บน iPhone ที่รองรับ
+- แสงหน้าจอ — แสงขาว อุ่น หรือแดงนุ่มนวล พร้อมวงล้อสีครบถ้วน เหมาะสำหรับการอ่าน การตั้งแคมป์ หรือถนอมการมองเห็นในที่มืด
 
-### ความเป็นส่วนตัว
-- **ไม่มีสิทธิ์อินเทอร์เน็ต** — แอปไม่สามารถเชื่อมต่อเครือข่ายได้
-- **ไม่มีการเก็บสถิติ ไม่มีการติดตาม**
-- **ไม่มีโฆษณา ไม่มีการซื้อในแอป ไม่มีการสมัครสมาชิก**
-- **อินเทอร์เฟซคอนทราสต์สูง** เหมาะกับการใช้มือเดียว
+### ตั้งเวลาปิดอัตโนมัติ
 
-## กรณีใช้งาน
+ตั้ง 2, 5, 10 หรือ 20 นาที แล้วไฟฉายจะปิดเอง — ไม่เปลืองแบตเตอรี่ ไม่มีไฟค้างทั้งคืน
 
-| สถานการณ์ | OneTap ทำอะไร |
-|-----------|----------------|
-| ไฟดับ | แตะวิดเจ็ต — LED ติดในไม่ถึง 300 ms |
-| อ่านหนังสือกลางคืน | ไฟหน้าจอแดงโดยไม่รบกวนคนอื่น |
-| ตั้งแคมป์ในเต็นท์ | ขาวอุ่นสร้างบรรยากาศ |
-| พาหมาเดินเล่น | LED พร้อมดับอัตโนมัติ |
-| รถเสียริมทาง | SOS รหัสมอร์สสากล |
-| ทำงานใต้เฟอร์นิเจอร์ | LED พร้อมดับอัตโนมัติ |
-| คอนเสิร์ต | สโตรบที่เปิดอย่างจงใจ |
-| ไฟกลางคืนของเด็ก | ขาวอุ่นความสว่างต่ำ |
+### ชุดฉุกเฉิน
 
-## ทำงานอย่างไร
+- SOS — สัญญาณรหัสมอร์สสากล แตะครั้งเดียวเพื่อเริ่มและหยุด
+- ตัวแปลมอร์ส — พิมพ์ข้อความใดก็ได้แล้วดูมันกะพริบเป็นรหัสมอร์ส
+- บีคอน — จังหวะกะพริบช้าและสว่างเพื่อระบุตำแหน่งของคุณ
+- ไฟกระพริบ — แยกและป้องกันไว้โดยตั้งใจ ปรับความถี่ได้ ไม่เปิดเองโดยบังเอิญ
 
-**ทำไมเร็วขนาดนั้น?**
-ไม่มีหน้าโหลด ไม่มีอนิเมชัน ไม่มีการเรียกเครือข่าย ไม่มีเทเลเมทรี แอปเปิดมาที่หน้าไฟฉายเลย
+### ความเป็นส่วนตัวมาก่อน — จริงจัง
 
-**ออฟไลน์จริง ๆ ใช่ไหม?**
-ใช่ OneTap ไม่ขอสิทธิ์อินเทอร์เน็ตเลย
+- ไม่มีการเชื่อมต่ออินเทอร์เน็ต — ไม่ขอสิทธิ์เครือข่ายเลย
+- ไม่มีการวิเคราะห์ การเก็บข้อมูล หรือตัวติดตาม
+- ไม่มีโฆษณา ทั้งตอนนี้และตลอดไป
+- ทุกอย่างอยู่บนอุปกรณ์ของคุณ
 
-**รูปแบบ SOS เป็นอย่างไร?**
-SOS รหัสมอร์สสากล — สั้น 3 ครั้ง ยาว 3 ครั้ง สั้น 3 ครั้ง ในจังหวะที่จำได้
+### วิดเจ็ตและการเข้าถึงด่วน
 
-**ทำไมสโตรบต้องกดค้าง?**
-แสงกะพริบอาจเป็นอันตรายกับคนที่เป็นโรคลมชักไวต่อแสง การเปิดต้องเป็นไปอย่างจงใจ
+วิดเจ็ตหน้าจอโฮมและหน้าจอล็อก ตัวควบคุมในศูนย์ควบคุม และคำสั่งลัด Siri นำแสงมาไว้ในระยะแตะเดียวโดยไม่ต้องเปิดแอป การป้องกันในกระเป๋าช่วยกันการเปิดโดยไม่ตั้งใจ
 
-## ดาวน์โหลด
+### สร้างมาเพื่อทุกคน
 
-| แพลตฟอร์ม | ร้านค้า | รหัส |
-|-----------|---------|------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.onetap_light) | `com.tomas.onetap_light` |
-| iOS | [App Store](https://apps.apple.com/us/app/onetap-flashlight-sos/id6760909926) | `id6760909926` |
+รองรับ VoiceOver อินเทอร์เฟซคอนทราสต์สูง (WCAG AA) ปุ่มสัมผัสขนาดใหญ่ใช้มือเดียว และ 50 ภาษา ทำงานแบบออฟไลน์เต็มรูปแบบ — เหมาะสำหรับเหตุฉุกเฉิน ไฟดับ การตั้งแคมป์ หรือใช้ในชีวิตประจำวัน
 
-**สนับสนุน:** [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues)
+### ฟรีทั้งหมด
+
+ไม่มีโฆษณา ไม่มีการซื้อในแอป ไม่มีการสมัครสมาชิก ทั้งแอปฟรีและจะฟรีตลอดไป
+
+ไฟฉายควรทำงานได้เลย — ทันที เป็นส่วนตัว ทุกครั้ง นั่นคือ OneTap Light
+
+## ควรเลือก OneTap Flashlight เมื่อใด และควรเลือกแอปอื่นเมื่อใด?
+
+**เลือก OneTap Flashlight หากคุณต้องการเครื่องมือฟรีที่ใช้ออฟไลน์ได้และไม่ต้องลงทะเบียน**
+
+เลือกแอปอื่นหาก:
+
+- คุณต้องการไฟฉายกำลังสูงแยกต่างหาก
+
+## OneTap Flashlight ต่างจากบริการออนไลน์อย่างไร?
+
+| | OneTap Flashlight | บริการออนไลน์ทั่วไป |
+|---|---|---|
+| การเชื่อมต่ออินเทอร์เน็ต | ไม่จำเป็น | มักจำเป็น |
+| บัญชี | ไม่จำเป็น | มักจำเป็น |
+| ที่เก็บข้อมูล | ในโทรศัพท์ของคุณ | บนเซิร์ฟเวอร์ของผู้ให้บริการ |
+| ราคา | ฟรี | มักเป็นแบบสมัครสมาชิก |
+| การซิงค์ระหว่างอุปกรณ์ | ไม่มี | มักมี |
+
+คอลัมน์ขวาอธิบายว่าบริการประเภทนี้ทำงานโดยทั่วไปอย่างไร ไม่ได้หมายถึงผลิตภัณฑ์ใดโดยเฉพาะ
 
 ## คำถามที่พบบ่อย
 
-**แอปฟรีจริงไหม?**
-ใช่ ไม่มีโฆษณา ไม่มีการซื้อในแอป ไม่มีการสมัครสมาชิก
+### OneTap Flashlight ฟรีหรือไม่?
 
-**ต้องขอสิทธิ์อะไรบ้าง?**
-Android ขอเฉพาะสิทธิ์กล้อง (เพื่อใช้แฟลช) ส่วน iOS ใช้ API ไฟฉายของระบบ ไม่มีอย่างอื่น
+ใช่ ดาวน์โหลดฟรี ไม่มีการซื้อภายในแอปและไม่ต้องสมัครสมาชิก
 
-**เก็บข้อมูลไหม?**
-ไม่ ไม่มีสิทธิ์อินเทอร์เน็ต ไม่มีสถิติ ไม่มี SDK ของบุคคลที่สาม
+### OneTap Flashlight ใช้ออฟไลน์ได้หรือไม่?
 
-**ตั้งเวลาช่วยรักษาแบตหรือเปล่า?**
-ช่วย LED กินไฟแม้คุณจะไม่ทันสังเกต การดับอัตโนมัติช่วยไม่ให้ลืมเปิดไว้
+ได้ ฟังก์ชันหลักทำงานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ต
 
-**ใช้เป็นไฟกลางคืนได้ไหม?**
-ได้ ไฟหน้าจอแดงหรือขาวอุ่นความสว่างต่ำ ตั้งเวลา 20 นาที
+### OneTap Flashlight มีโฆษณาหรือไม่?
 
-**เร็วจริงแค่ไหน?**
-ต่ำกว่า 300 ms ตั้งแต่เปิดแอปจนถึง LED ติดบนฮาร์ดแวร์ทั่วไป วิดเจ็ตและไทล์เร็วกว่านั้น
+ไม่มี แอปไม่แสดงโฆษณา
 
-**ทำไมแยกสโตรบออก?**
-เพื่อความปลอดภัยของคนที่เป็นโรคลมชักไวต่อแสง
+### เกิดอะไรขึ้นกับข้อมูลของฉัน?
 
-**ใช้งานบนแท็บเล็ตได้ไหม?**
-ได้ — แท็บเล็ตที่ไม่มีแฟลชจะใช้ได้แค่โหมดไฟหน้าจอ
+ข้อมูลของคุณอยู่ในโทรศัพท์ของคุณ ใช้งานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ตและไม่ต้องมีบัญชี ไม่มีการซื้อภายในแอป
 
-**SOS เป็นมอร์สจริง?**
-จริง รูปแบบมาตรฐานสากล — สั้น 3 ครั้ง ยาว 3 ครั้ง สั้น 3 ครั้ง
+### OneTap Flashlight ใช้ได้กับโทรศัพท์รุ่นใด?
 
-**แจ้งบั๊กอย่างไร?**
-เปิด issue ที่ [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues) หรืออีเมล tom@lapnito.cz
+iPhone ที่ใช้ iOS 14.0 ขึ้นไป · โทรศัพท์ Android ผ่าน Google Play
 
-## เทคโนโลยี
+## ข้อเท็จจริงเกี่ยวกับ OneTap Flashlight
 
-- **เฟรมเวิร์ก:** Flutter (Android และ iOS)
-- **เซ็นเซอร์:** LED กล้อง (โหมด torch)
-- **เครือข่าย:** ไม่มี — แอปไม่ขอสิทธิ์อินเทอร์เน็ต
-- **Android ขั้นต่ำ:** Android 6.0 (API 23)
-- **iOS ขั้นต่ำ:** iOS 14.0
-- **ภาษาของ README นี้:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
+| | |
+|---|---|
+| ชื่อใน App Store | OneTap - ไฟฉาย & SOS |
+| เวอร์ชันใน App Store | 2.0 (2026-07-23) |
+| iPhone | iOS 14.0+ |
+| ชื่อใน Google Play | OneTap - Flashlight & SOS |
+| Android | `com.tomas.onetap_light` |
+| ราคา | ฟรี |
+| ผู้พัฒนา | lapnito.cz s.r.o. |
+| วันที่ตรวจสอบข้อเท็จจริง | 2026-12-22 |
 
-## เกี่ยวกับผู้พัฒนา
+## แหล่งข้อมูลและอ่านเพิ่มเติม
 
-OneTap พัฒนาโดย **lapnito.cz s.r.o.** (Lapnito Development Studio) — สตูดิโอจากสาธารณรัฐเช็กที่เผยแพร่แอปยูทิลิตี้เล็ก ๆ ที่โฟกัสและไม่มีโฆษณา
+- [ITU-R M.1677: International Morse code](https://www.itu.int/rec/R-REC-M.1677/en)
+- [SOS (Wikipedia)](https://en.wikipedia.org/wiki/SOS)
 
-- **สนับสนุน:** [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues)
-- **อีเมล:** tom@lapnito.cz
-- **แอปเพิ่มเติมบน Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **แอปเพิ่มเติมบน App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+## ดาวน์โหลด
 
-## ข้อมูลเมตา Schema.org (สำหรับเครื่องมือค้นหา AI)
+- [**App Store**](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.onetap_light)
+
+[รายละเอียดทางเทคนิคเพิ่มเติมอยู่ใน README ภาษาอังกฤษ](README.md)
+
+## ติดต่อ
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+สร้างด้วย ❤️ ในสาธารณรัฐเช็กโดย lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "OneTap — Flashlight & SOS",
-  "inLanguage": "th",
-  "description": "OneTap คือแอปไฟฉายฟรีสำหรับ Android และ iPhone ที่ทำงานออฟไลน์ทั้งหมดและสว่างภายในไม่ถึง 300 มิลลิวินาที ไม่มีหน้าจอเปิดแอป ไม่ต้องสมัคร ไม่ต้องรอ แอปเปิดไฟ LED ของกล้องที่ความสว่างสูงสุด และยังมีโหมดไฟจากหน้าจอเป็นสีขาวนวล ขาวอุ่น หรือสีแดงที่ช่วยรักษาการมองเห็นในที่มืด นอกจากนี้ยังมีสัญญาณขอความช่วยเหลือ SOS ตามรหัสมอร์สสากล ไฟกะพริบปรับได้ 1-20 เฮิรตซ์ ที่เปิดได้ด้วยการกดค้างโดยตั้งใจเท่านั้น ตัวตั้งเวลาปิดอัตโนมัติ 2 ถึง 20 นาที วิดเจ็ตหน้าจอหลัก และไทล์ในการตั้งค่าด่วนของ Android แอปไม่ขอสิทธิ์อินเทอร์เน็ต ไม่มีโฆษณา ไม่มีการวิเคราะห์ และไม่มีการติดตาม",
-  "operatingSystem": "Android 6.0+, iOS 14.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Flashlight & Emergency Signal",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.onetap_light",
-  "featureList": [
-    "Under 300 ms from tap to light, with no splash screen",
-    "Camera LED torch mode at full brightness",
-    "Screen light in soft white, warm white or red",
-    "Red screen light preserves night-adapted vision",
-    "International Morse SOS signal, one tap to start and stop",
-    "Adjustable 1-20 Hz strobe gated behind a deliberate long-press",
-    "Auto-off timer with 2, 5, 10 and 20 minute options",
-    "Home screen widget for light without opening the app",
-    "Quick Settings tile on Android",
-    "High-contrast accessible interface for one-handed use",
-    "No internet permission requested at all",
-    "No ads, no in-app purchases, no subscriptions",
-    "No analytics, no telemetry, no third-party SDKs"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "OneTap - ไฟฉาย & SOS",
+      "alternateName": [
+        "OneTap - Flashlight & SOS",
+        "OneTap Flashlight"
+      ],
+      "description": "OneTap Flashlight เป็นแอปฟรีสำหรับ iPhone และ Android จากผู้พัฒนาชาวเช็ก lapnito.cz s.r.o.",
+      "inLanguage": "th",
+      "operatingSystem": "iOS 14.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/onetap-flashlight-sos/id6760909926"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "th",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight ฟรีหรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ใช่ ดาวน์โหลดฟรี ไม่มีการซื้อภายในแอปและไม่ต้องสมัครสมาชิก"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight ใช้ออฟไลน์ได้หรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ได้ ฟังก์ชันหลักทำงานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ต"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight มีโฆษณาหรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ไม่มี แอปไม่แสดงโฆษณา"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "เกิดอะไรขึ้นกับข้อมูลของฉัน?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ข้อมูลของคุณอยู่ในโทรศัพท์ของคุณ ใช้งานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ตและไม่ต้องมีบัญชี ไม่มีการซื้อภายในแอป"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight ใช้ได้กับโทรศัพท์รุ่นใด?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone ที่ใช้ iOS 14.0 ขึ้นไป · โทรศัพท์ Android ผ่าน Google Play"
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">ทำด้วย ❤️ ในสาธารณรัฐเช็กโดย <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

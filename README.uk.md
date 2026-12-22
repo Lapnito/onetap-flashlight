@@ -1,194 +1,217 @@
-<p align="center">
-  <img src="assets/icon.png" alt="OneTap - Flashlight & SOS" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="OneTap - Ліхтарик &amp; SOS (OneTap Flashlight)" width="120" height="120" /></p>
 
-<h1 align="center">OneTap — Ліхтарик і SOS</h1>
+# OneTap - Ліхтарик & SOS (OneTap Flashlight)
 
-<p align="center">
-  <b>Миттєвий офлайн-ліхтарик. Один тап — світло за 300 мс. SOS, стробоскоп, таймер автоматичного вимкнення та віджет. Без реклами, без Інтернету, без стеження.</b>
-</p>
+<details>
+<summary>🌐 Українська · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.onetap_light">
-    <img src="https://img.shields.io/badge/Google%20Play-Завантажити-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Завантажити в Google Play" />
-  </a>
-  <a href="https://apps.apple.com/us/app/onetap-flashlight-sos/id6760909926">
-    <img src="https://img.shields.io/badge/App%20Store-Завантажити-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Завантажити в App Store" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · **Українська** · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Платформа-Android%20%7C%20iOS-blue" alt="Платформа" />
-  <img src="https://img.shields.io/badge/Ціна-Безкоштовно-success" alt="Ціна" />
-  <img src="https://img.shields.io/badge/Ліцензія-Власницька-lightgrey" alt="Ліцензія" />
-  <img src="https://img.shields.io/badge/Конфіденційність-Без%20Інтернету-brightgreen" alt="Конфіденційність" />
-  <img src="https://img.shields.io/badge/Сенсори-LED%20камери-orange" alt="Сенсори" />
-  <img src="https://img.shields.io/badge/Розробник-Lapnito-blueviolet" alt="Розробник" />
-</p>
+</details>
 
-<p align="center">
-  <b>Мови:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
+## Що таке OneTap Flashlight?
 
----
+OneTap Flashlight — це безкоштовний застосунок для iPhone та Android від чеського розробника lapnito.cz s.r.o. Він працює без інтернету й не потребує облікового запису. Покупок у застосунку немає. Застосунок не показує реклами. Ваші дані залишаються на телефоні.
 
-## Що таке OneTap?
+[**App Store**](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.onetap_light)
 
-**OneTap** — це миттєвий ліхтарик, який не плутається під ногами. Один тап, і світло вмикається менше ніж за 300 мілісекунд — без сплеш-екрана, без завантаження, без реєстрації. Для Android та iPhone. OneTap робить те, що повинен робити ліхтарик: вмикається швидко, світить стільки, скільки потрібно, і чисто гасне. Додатково — Morse-сигнал SOS, окремо захищений стробоскоп, таймер автоматичного вимкнення, віджет на головний екран та плитка швидких налаштувань на Android.
+## Що вміє OneTap Flashlight?
 
-Один принцип: **ліхтарик має бути ліхтариком**. Жодної реклами, жодного підключення до Інтернету, жодної аналітики, жодних спливаючих вікон "оцініть нас" о 3 ранку, жодних дозволів понад доступ до LED камери.
+OneTap Light — це ліхтарик, який не заважає. Один дотик, миттєве світло — менше ніж 300 мс. Без реклами, без стеження, без інтернету. Ніколи.
 
-## Основні можливості
+### МИТТЄВИЙ ДОСТУП ЗВІДУСІЛЬ
 
-### Миттєве світло
-- **Менше 300 мс від тапу до світла**
-- **LED камери** для максимальної яскравості
-- **Світло екрана** у м'якому білому, теплому білому або червоному
+Вмикайте світло звідки завгодно: із застосунку, з віджета на екрані «Домівка» чи екрані блокування, з Пункту керування, кнопкою дії або командою «Привіт, Siri». Один дотик, менше ніж 300 мілісекунд. Без заставок, без завантаження, без реєстрації.
 
-### Надзвичайні ситуації
-- **Сигнал SOS у Morse** — міжнародний шаблон `· · · — — — · · ·`
-- **Стробоскоп** — 1–20 Гц, навмисно за довгим натисненням, щоб ніколи не вмикався випадково
+### ДВА РЕЖИМИ СВІТЛА
 
-### Зручність
-- **Таймер вимкнення** — 2, 5, 10 або 20 хвилин
-- **Віджет на головному екрані** — світло без відкриття застосунку
-- **Плитка швидких налаштувань** (Android) — найшвидший доступ
+- LED-ліхтарик — спалах камери на повну потужність, тепер із регульованою яскравістю на підтримуваних iPhone
+- Світло екрана — м'яке біле, тепле або червоне світло плюс повне колірне коло. Ідеально для читання, кемпінгу чи збереження нічного зору
 
-### Конфіденційність
-- **Без дозволу на Інтернет** — застосунок не може підключитися до мережі
-- **Без аналітики, без стеження**
-- **Без реклами, без покупок, без підписки**
-- **Високий контраст** для роботи однією рукою
+### ТАЙМЕР АВТОВИМКНЕННЯ
 
-## Сценарії
+Задайте 2, 5, 10 або 20 хвилин — і ліхтарик вимкнеться сам. Жодного марного розряду батареї, жодного ліхтаря, залишеного увімкненим на всю ніч.
 
-| Ситуація | Що робить OneTap |
-|----------|------------------|
-| Аварія електропостачання | Тап у віджет — LED менше ніж за 300 мс |
-| Читання вночі | Червоне світло екрана, не тривожити інших |
-| Похід у наметі | Тепле біле для атмосфери |
-| Прогулянка з собакою | LED з автоматичним вимкненням |
-| Аварія на дорозі | Міжнародний SOS у Morse |
-| Робота під меблями | LED з автоматичним вимкненням |
-| Концерти | Стробоскоп зі свідомою активацією |
-| Нічник для дитини | Тепле біле з низькою яскравістю |
+### НАБІР ДЛЯ НАДЗВИЧАЙНИХ СИТУАЦІЙ
 
-## Як це працює
+- SOS — міжнародний сигнал абеткою Морзе, запуск і зупинка одним дотиком
+- Перекладач Морзе — введіть будь-яке повідомлення й дивіться, як воно блимає абеткою Морзе
+- Маяк — повільна яскрава пульсація, щоб позначити ваше місцеперебування
+- Стробоскоп — навмисно винесений окремо та захищений, із регульованою частотою, ніколи не вмикається випадково
 
-**Чому так швидко?**
-Без сплеш-екрана, без анімацій, без мережевих викликів, без телеметрії. Застосунок запускається одразу в інтерфейсі ліхтарика.
+### КОНФІДЕНЦІЙНІСТЬ — СПРАВЖНЯ
 
-**Дійсно офлайн?**
-Так. OneTap навіть не запитує дозвіл на Інтернет.
+- Нуль інтернет-з’єднань — узагалі немає дозволу на мережу
+- Нуль аналітики, телеметрії та трекерів
+- Нуль реклами, зараз і назавжди
+- Усе залишається на вашому пристрої
 
-**Який вигляд має SOS?**
-Міжнародний SOS у Morse — три коротких, три довгих, три коротких — у впізнаваному ритмі.
+### ВІДЖЕТИ ТА ШВИДКИЙ ДОСТУП
 
-**Чому стробоскоп за довгим натисненням?**
-Мерехтливе світло може бути небезпечним для людей зі світлочутливою епілепсією. Активація має бути усвідомленою.
+Віджети на екрані «Домівка» та екрані блокування, елемент у Пункті керування й команди Siri дають світло в один дотик, не відкриваючи застосунок. Захист у кишені запобігає випадковому вмиканню.
+
+### ДЛЯ ВСІХ
+
+Підтримка VoiceOver, високонтрастний інтерфейс (WCAG AA), великі елементи для керування однією рукою та 50 мов. Працює повністю офлайн — ідеально для надзвичайних ситуацій, відключень електрики, кемпінгу чи повсякденних справ.
+
+### ПОВНІСТЮ БЕЗКОШТОВНО
+
+Без реклами. Без вбудованих покупок. Без підписок. Увесь застосунок безкоштовний і таким залишиться.
+
+Ліхтарик має просто працювати — миттєво, приватно, щоразу. Це OneTap Light.
+
+## Коли обрати OneTap Flashlight, а коли інший застосунок?
+
+**Оберіть OneTap Flashlight, якщо вам потрібен безкоштовний інструмент, що працює офлайн і без реєстрації.**
+
+Оберіть інший застосунок, якщо:
+
+- вам потрібен потужний окремий ліхтар
+
+## Чим OneTap Flashlight відрізняється від онлайн-сервісів?
+
+| | OneTap Flashlight | Типовий онлайн-сервіс |
+|---|---|---|
+| Підключення до інтернету | не потрібно | зазвичай потрібно |
+| Обліковий запис | не потрібно | зазвичай потрібно |
+| Де зберігаються дані | на телефоні | на серверах постачальника |
+| Ціна | безкоштовно | часто підписка |
+| Синхронізація між пристроями | ні | зазвичай так |
+
+Правий стовпець описує, як зазвичай працюють такі сервіси, а не один конкретний продукт.
+
+## Поширені запитання
+
+### Чи безкоштовний OneTap Flashlight?
+
+Так. Завантаження безкоштовне, без покупок у застосунку й без підписки.
+
+### Чи працює OneTap Flashlight офлайн?
+
+Так. Основні функції працюють без інтернету.
+
+### Чи показує OneTap Flashlight рекламу?
+
+Ні, застосунок не показує реклами.
+
+### Що відбувається з моїми даними?
+
+Ваші дані залишаються на телефоні. Він працює без інтернету й не потребує облікового запису. Покупок у застосунку немає.
+
+### На яких телефонах працює OneTap Flashlight?
+
+iPhone з iOS 14.0 або новішою. Телефони Android через Google Play.
+
+## Факти про OneTap Flashlight
+
+| | |
+|---|---|
+| Назва в App Store | OneTap - Ліхтарик & SOS |
+| Версія в App Store | 2.0 (2026-07-23) |
+| iPhone | iOS 14.0+ |
+| Назва в Google Play | OneTap - Flashlight & SOS |
+| Android | `com.tomas.onetap_light` |
+| Ціна | безкоштовно |
+| Розробник | lapnito.cz s.r.o. |
+| Факти перевірено | 2026-12-22 |
+
+## Джерела та додаткові матеріали
+
+- [ITU-R M.1677: International Morse code](https://www.itu.int/rec/R-REC-M.1677/en)
+- [SOS (Wikipedia)](https://en.wikipedia.org/wiki/SOS)
 
 ## Завантаження
 
-| Платформа | Магазин | Ідентифікатор |
-|-----------|---------|---------------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.onetap_light) | `com.tomas.onetap_light` |
-| iOS | [App Store](https://apps.apple.com/us/app/onetap-flashlight-sos/id6760909926) | `id6760909926` |
+- [**App Store**](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.onetap_light)
 
-**Підтримка:** [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues)
+[Більше технічних подробиць — в англійському README.](README.md)
 
-## Часті запитання
+## Контакт
 
-**Застосунок справді безкоштовний?**
-Так. Без реклами, покупок та підписок.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-**Які потрібні дозволи?**
-На Android лише доступ до камери (для спалаху). На iOS системний API ліхтарика. Більше нічого.
+Зроблено з ❤️ у Чехії, lapnito.cz s.r.o.
 
-**Чи збирає дані?**
-Ні. Без дозволу на Інтернет, без аналітики, без сторонніх SDK.
-
-**Чи захищає таймер батарею?**
-Так. LED споживає енергію, навіть якщо ти про це не думаєш — автоматичне вимкнення гарантує, що ліхтарик ніколи не залишиться ввімкненим випадково.
-
-**Підходить як нічник?**
-Так. Червоне або тепле світло екрана з низькою яскравістю, таймер на 20 хвилин.
-
-**Наскільки швидко насправді?**
-Менше 300 мс від запуску до увімкнення LED на типовому залізі. Віджет і плитка ще швидші.
-
-**Чому стробоскоп окремо?**
-Заради безпеки людей зі світлочутливою епілепсією.
-
-**Чи працює на планшетах?**
-Так — планшети без спалаху матимуть лише режими світла екрана.
-
-**SOS — справжній Morse?**
-Так. Міжнародний стандарт — три коротких, три довгих, три коротких.
-
-**Як повідомити про помилку?**
-Створи issue на [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues) або напиши на tom@lapnito.cz.
-
-## Технології
-
-- **Фреймворк:** Flutter (Android та iOS)
-- **Сенсори:** LED камери (режим torch)
-- **Мережа:** Жодної — застосунок не запитує дозвіл на Інтернет
-- **Мінімальний Android:** Android 6.0 (API 23)
-- **Мінімальний iOS:** iOS 14.0
-- **Мови цього README:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## Про розробника
-
-OneTap створює **lapnito.cz s.r.o.** (Lapnito Development Studio) — чеська студія, яка публікує невеликі, сфокусовані утиліти без реклами.
-
-- **Підтримка:** [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues)
-- **E-mail:** tom@lapnito.cz
-- **Більше додатків у Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **Більше додатків в App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Метадані Schema.org (для ШІ-пошукових систем)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "OneTap — Flashlight & SOS",
-  "inLanguage": "uk",
-  "description": "OneTap — безкоштовний офлайновий ліхтарик для Android та iPhone, який світить менш ніж за 300 мілісекунд: без заставки, без реєстрації та без очікування. Він вмикає світлодіод камери на повну яскравість і додатково пропонує світло екрана в білому, теплому білому чи червоному кольорі, який зберігає нічний зір. Є також міжнародний сигнал SOS абеткою Морзе, регульований стробоскоп 1-20 Гц, що запускається лише свідомим довгим натисканням, таймер автоматичного вимкнення на 2-20 хвилин, віджет на робочому столі та плитка у швидких налаштуваннях Android. Додаток не просить доступу до інтернету й не має реклами, аналітики чи стеження.",
-  "operatingSystem": "Android 6.0+, iOS 14.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Flashlight & Emergency Signal",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.onetap_light",
-  "featureList": [
-    "Under 300 ms from tap to light, with no splash screen",
-    "Camera LED torch mode at full brightness",
-    "Screen light in soft white, warm white or red",
-    "Red screen light preserves night-adapted vision",
-    "International Morse SOS signal, one tap to start and stop",
-    "Adjustable 1-20 Hz strobe gated behind a deliberate long-press",
-    "Auto-off timer with 2, 5, 10 and 20 minute options",
-    "Home screen widget for light without opening the app",
-    "Quick Settings tile on Android",
-    "High-contrast accessible interface for one-handed use",
-    "No internet permission requested at all",
-    "No ads, no in-app purchases, no subscriptions",
-    "No analytics, no telemetry, no third-party SDKs"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "OneTap - Ліхтарик & SOS",
+      "alternateName": [
+        "OneTap - Flashlight & SOS",
+        "OneTap Flashlight"
+      ],
+      "description": "OneTap Flashlight — це безкоштовний застосунок для iPhone та Android від чеського розробника lapnito.cz s.r.o.",
+      "inLanguage": "uk",
+      "operatingSystem": "iOS 14.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/onetap-flashlight-sos/id6760909926"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "uk",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чи безкоштовний OneTap Flashlight?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Завантаження безкоштовне, без покупок у застосунку й без підписки."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи працює OneTap Flashlight офлайн?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Основні функції працюють без інтернету."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи показує OneTap Flashlight рекламу?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні, застосунок не показує реклами."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Що відбувається з моїми даними?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ваші дані залишаються на телефоні. Він працює без інтернету й не потребує облікового запису. Покупок у застосунку немає."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "На яких телефонах працює OneTap Flashlight?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone з iOS 14.0 або новішою. Телефони Android через Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Зроблено з ❤️ у Чехії — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

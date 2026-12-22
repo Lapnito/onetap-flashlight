@@ -1,194 +1,217 @@
-<p align="center">
-  <img src="assets/icon.png" alt="OneTap - Flashlight & SOS" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="OneTap - El feneri &amp; SOS (OneTap Flashlight)" width="120" height="120" /></p>
 
-<h1 align="center">OneTap — El Feneri ve SOS</h1>
+# OneTap - El feneri & SOS (OneTap Flashlight)
 
-<p align="center">
-  <b>Anında çevrimdışı el feneri. Tek dokunuş, 300 ms'den kısa sürede ışık. SOS, strob, otomatik kapanma sayacı ve widget. Reklamsız, internetsiz, takipsiz.</b>
-</p>
+<details>
+<summary>🌐 Türkçe · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.onetap_light">
-    <img src="https://img.shields.io/badge/Google%20Play-İndir-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play'de edinin" />
-  </a>
-  <a href="https://apps.apple.com/us/app/onetap-flashlight-sos/id6760909926">
-    <img src="https://img.shields.io/badge/App%20Store-İndir-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store'dan indirin" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · **Türkçe** · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-blue" alt="Platform" />
-  <img src="https://img.shields.io/badge/Fiyat-Ücretsiz-success" alt="Fiyat" />
-  <img src="https://img.shields.io/badge/Lisans-Tescilli-lightgrey" alt="Lisans" />
-  <img src="https://img.shields.io/badge/Gizlilik-İnternet%20Yok-brightgreen" alt="Gizlilik" />
-  <img src="https://img.shields.io/badge/Sensörler-Kamera%20LED-orange" alt="Sensörler" />
-  <img src="https://img.shields.io/badge/Geliştirici-Lapnito-blueviolet" alt="Geliştirici" />
-</p>
+</details>
 
-<p align="center">
-  <b>Diller:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
+## OneTap Flashlight nedir?
 
----
+OneTap Flashlight, Çek geliştirici lapnito.cz s.r.o. tarafından iPhone ve Android için yapılmış ücretsiz bir uygulamadır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur. Uygulama reklam göstermez. Verileriniz telefonunuzda kalır.
 
-## OneTap nedir?
+[**App Store**](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.onetap_light)
 
-**OneTap**, yoluna çıkmayan anlık el fenerdir. Tek dokunuş, 300 milisaniyeden kısa sürede ışık — açılış ekranı yok, yükleme yok, kayıt yok. Android ve iPhone için. OneTap bir el fenerinin iyi yapması gerekenlere odaklanır: hızla yanmak, gerektiği kadar açık kalmak, temiz şekilde sönmek. Bunun yanında Mors SOS sinyali, kasıtlı olarak ayrı tutulan strob modu, otomatik kapanma sayacı, ana ekran widget'ı ve Android'de Hızlı Ayarlar kutucuğu içerir.
+## OneTap Flashlight neler yapabilir?
 
-Tek prensip: **bir el feneri el feneri olmalı**. Reklam yok, internet bağlantısı yok, analitik yok, gece yarısı "puan ver" pop-up'ı yok, kamera flaşı dışında izin yok.
+OneTap Light, yolunuzdan çekilen el fenerdir. Tek dokunuş, anında ışık — 300 ms altında. Reklam yok, takip yok, internet yok. Asla.
 
-## Temel özellikler
+### HER YERDE ANINDA ERİŞİM
 
-### Anında ışık
-- **Dokunuştan ışığa 300 ms'den az**
-- **Kamera LED'i** maksimum parlaklık için
-- **Ekran ışığı** yumuşak beyaz, sıcak beyaz veya kırmızı
+Işığı her yerden açın: uygulamadan, bir Ana Ekran veya Kilit Ekranı widget'ından, Kontrol Merkezinden, Aksiyon Düğmesinden ya da "Hey Siri" ile. Tek dokunuş, 300 milisaniyenin altında. Açılış ekranı yok, yükleme yok, kayıt yok.
 
-### Acil durum
-- **Mors SOS sinyali** — uluslararası `· · · — — — · · ·` deseni
-- **Strob modu** — 1–20 Hz, kasıtlı olarak uzun basışla korunur, asla yanlışlıkla başlamaz
+### İKİ IŞIK MODU
 
-### Kolaylık
-- **Otomatik kapanma sayacı** — 2, 5, 10 veya 20 dakika
-- **Ana ekran widget'ı** — uygulamayı açmadan ışığı yak
-- **Hızlı Ayarlar kutucuğu** (Android) — en hızlı erişim
+- LED Fener — tam güçlü kamera flaşı, desteklenen iPhone'larda artık ayarlanabilir parlaklıkla
+- Ekran Işığı — yumuşak beyaz, sıcak veya kırmızı ışık, ayrıca tam renk çarkı. Okumak, kamp yapmak ya da gece görüşünüzü korumak için mükemmel
 
-### Gizlilik
-- **İnternet izni yok** — uygulama ağa bağlanamaz
-- **Analitik yok, takip yok**
-- **Reklam yok, satın alma yok, abonelik yok**
-- **Yüksek kontrast arayüz** tek elle kullanım için
+### OTOMATİK KAPANMA ZAMANLAYICISI
 
-## Kullanım senaryoları
+2, 5, 10 veya 20 dakika ayarlayın; feneriniz kendiliğinden kapansın — boşa giden pil yok, gece boyu açık kalan fener yok.
 
-| Durum | OneTap ne yapar |
-|-------|-----------------|
-| Elektrik kesintisi | Widget'a dokun — 300 ms'de LED |
-| Gece okuma | Kırmızı ekran ışığı, başkalarını rahatsız etmeden |
-| Çadırda kamp | Sıcak beyaz, ortam için |
-| Köpek yürüyüşü | Otomatik kapanmalı LED |
-| Yol kenarında acil | Uluslararası Mors SOS |
-| Mobilya altında çalışma | Otomatik kapanmalı LED |
-| Konser / etkinlik | Bilinçli aktivasyonlu strob |
-| Bebek için gece lambası | Düşük parlaklıkta sıcak beyaz |
+### ACİL DURUM SETİ
 
-## Nasıl çalışır
+- SOS — uluslararası Mors kodu sinyali, başlatmak ve durdurmak için tek dokunuş
+- Mors çevirici — herhangi bir mesaj yazın ve Mors olarak yanıp söndüğünü izleyin
+- İşaret ateşi (beacon) — konumunuzu belirtmek için yavaş, parlak bir nabız
+- Strobo — bilerek ayrılmış ve korumalı, ayarlanabilir frekans, asla yanlışlıkla tetiklenmez
 
-**Niye bu kadar hızlı?**
-Açılış ekranı yok, animasyon yok, ağ çağrısı yok, telemetri yok. Uygulama doğrudan el feneri arayüzünde başlar.
+### ÖNCE GİZLİLİK — GERÇEKTEN
 
-**Gerçekten çevrimdışı mı?**
-Evet. OneTap internet izni bile istemiyor.
+- Sıfır internet bağlantısı — hiçbir ağ izni yok
+- Sıfır analiz, telemetri veya izleyici
+- Sıfır reklam, şimdi ve sonsuza dek
+- Her şey cihazınızda kalır
 
-**SOS deseni nasıl?**
-Uluslararası Mors SOS — üç kısa, üç uzun, üç kısa — tanınır bir ritimde.
+### WIDGET'LAR VE HIZLI ERİŞİM
 
-**Strob niye uzun basışla?**
-Yanıp sönen ışık, fotosensitif epilepsi olan kişiler için risklidir. Etkinleştirme bilinçli olmalı.
+Ana Ekran ve Kilit Ekranı widget'ları, Kontrol Merkezi denetimi ve Siri Kısayolları, uygulamayı açmadan ışığı tek dokunuş uzağınıza getirir. Cep koruması yanlışlıkla açılmayı önler.
 
-## İndir
+### HERKES İÇİN TASARLANDI
 
-| Platform | Mağaza | Tanımlayıcı |
-|----------|--------|-------------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.onetap_light) | `com.tomas.onetap_light` |
-| iOS | [App Store](https://apps.apple.com/us/app/onetap-flashlight-sos/id6760909926) | `id6760909926` |
+VoiceOver desteği, yüksek kontrastlı arayüz (WCAG AA), tek elle kullanım için büyük dokunma alanları ve 50 dil. Tamamen çevrimdışı çalışır — acil durumlar, elektrik kesintileri, kamp veya günlük kullanım için mükemmel.
 
-**Destek:** [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues)
+### TAMAMEN ÜCRETSİZ
 
-## Sıkça Sorulanlar
+Reklam yok. Uygulama içi satın alma yok. Abonelik yok. Uygulamanın tamamı ücretsiz ve her zaman ücretsiz kalacak.
 
-**Gerçekten ücretsiz mi?**
-Evet. Reklam, satın alma ve abonelik yok.
+Bir el feneri sadece çalışmalı — anında, gizlice, her seferinde. İşte OneTap Light.
 
-**Hangi izinler gerekiyor?**
-Android'de yalnızca kamera erişimi (flaş için). iOS'ta sistem el feneri API'si. Başka hiçbir şey.
+## Ne zaman OneTap Flashlight, ne zaman başka bir uygulama seçilmeli?
 
-**Veri topluyor mu?**
-Hayır. İnternet izni yok, analitik yok, üçüncü taraf SDK'sı yok.
+**Çevrimdışı ve kayıt olmadan çalışan ücretsiz bir araç istiyorsanız OneTap Flashlight uygulamasını seçin.**
 
-**Sayaç pili koruyor mu?**
-Evet. LED, fark etmesen de güç çeker — otomatik kapanma yanlışlıkla açık kalmaması için güvencedir.
+Şu durumlarda başka bir uygulama seçin:
 
-**Gece lambası olur mu?**
-Olur. Düşük parlaklıkta kırmızı veya sıcak beyaz ekran, 20 dakikalık sayaç.
+- güçlü ve ayrı bir el fenerine ihtiyacınız varsa
 
-**Gerçekten ne kadar hızlı?**
-Tipik donanımda başlatmadan LED'in yanmasına 300 ms'den az. Widget ve kutucuk daha da hızlıdır.
+## OneTap Flashlight çevrimiçi hizmetlerden nasıl ayrılır?
 
-**Strob niye ayrı?**
-Fotosensitif epilepsisi olan insanların güvenliği için.
+| | OneTap Flashlight | Tipik çevrimiçi hizmet |
+|---|---|---|
+| İnternet bağlantısı | gerekmez | genellikle gerekir |
+| Hesap | gerekmez | genellikle gerekir |
+| Verilerin saklandığı yer | telefonunuzda | sağlayıcının sunucularında |
+| Fiyat | ücretsiz | çoğunlukla abonelik |
+| Cihazlar arası eşitleme | hayır | genellikle evet |
 
-**Tabletlerde çalışır mı?**
-Evet — flaşı olmayan tabletler yalnızca ekran ışığı modlarına sahip olur.
+Sağ sütun tek bir ürünü değil, bu tür hizmetlerin genellikle nasıl çalıştığını anlatır.
 
-**SOS gerçek Mors mu?**
-Evet. Uluslararası standart — üç kısa, üç uzun, üç kısa.
+## Sık sorulan sorular
 
-**Hata nasıl bildirilir?**
-[github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues) adresinde issue aç ya da tom@lapnito.cz'ye yaz.
+### OneTap Flashlight ücretsiz mi?
 
-## Teknoloji
+Evet. İndirmesi ücretsizdir; uygulama içi satın alma ve abonelik yoktur.
 
-- **Çatı:** Flutter (Android ve iOS)
-- **Sensörler:** Kamera LED (torch modu)
-- **Ağ:** Yok — uygulama internet izni istemiyor
-- **Minimum Android:** Android 6.0 (API 23)
-- **Minimum iOS:** iOS 14.0
-- **Bu README'nin dilleri:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
+### OneTap Flashlight çevrimdışı çalışır mı?
 
-## Geliştirici hakkında
+Evet. Temel özellikler internet bağlantısı olmadan çalışır.
 
-OneTap'ı **lapnito.cz s.r.o.** (Lapnito Development Studio) yapar — küçük, odaklı ve reklamsız araçlar yayımlayan bir Çek stüdyosu.
+### OneTap Flashlight reklam gösterir mi?
 
-- **Destek:** [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues)
-- **E-posta:** tom@lapnito.cz
-- **Google Play'de daha fazla uygulama:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **App Store'da daha fazla uygulama:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+Hayır, uygulama reklam göstermez.
 
-## Schema.org meta verileri (yapay zekâ arama motorları için)
+### Verilerime ne olur?
+
+Verileriniz telefonunuzda kalır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur.
+
+### OneTap Flashlight hangi telefonlarda çalışır?
+
+iOS 14.0 veya üzeri sürüme sahip iPhone. Google Play üzerinden Android telefonlar.
+
+## OneTap Flashlight hakkında bilgiler
+
+| | |
+|---|---|
+| App Store'daki adı | OneTap - El feneri & SOS |
+| App Store'daki sürüm | 2.0 (2026-07-23) |
+| iPhone | iOS 14.0+ |
+| Google Play'deki adı | OneTap - Flashlight & SOS |
+| Android | `com.tomas.onetap_light` |
+| Fiyat | ücretsiz |
+| Geliştirici | lapnito.cz s.r.o. |
+| Bilgilerin kontrol tarihi | 2026-12-22 |
+
+## Kaynaklar ve ek okumalar
+
+- [ITU-R M.1677: International Morse code](https://www.itu.int/rec/R-REC-M.1677/en)
+- [SOS (Wikipedia)](https://en.wikipedia.org/wiki/SOS)
+
+## İndirme
+
+- [**App Store**](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.onetap_light)
+
+[Daha fazla teknik ayrıntı İngilizce README dosyasındadır.](README.md)
+
+## İletişim
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+lapnito.cz s.r.o. tarafından Çekya'da ❤️ ile yapıldı
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "OneTap — Flashlight & SOS",
-  "inLanguage": "tr",
-  "description": "OneTap, Android ve iPhone için 300 milisaniyeden kısa sürede yanan, ücretsiz ve çevrimdışı çalışan bir el fenerdir; açılış ekranı, kayıt ve bekleme yoktur. Kamera LED'ini tam parlaklıkta yakar, ayrıca gece görüşünü koruyan beyaz, sıcak beyaz veya kırmızı ekran ışığı sunar. Uluslararası Mors SOS sinyali, yalnızca bilinçli uzun basışla çalışan 1-20 Hz ayarlanabilir stroboskop, 2 ila 20 dakikalık otomatik kapanma sayacı, ana ekran widget'ı ve Android Hızlı Ayarlar kutucuğu da bulunur. İnternet izni istemez; reklam, analitik veya takip içermez.",
-  "operatingSystem": "Android 6.0+, iOS 14.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Flashlight & Emergency Signal",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.onetap_light",
-  "featureList": [
-    "Under 300 ms from tap to light, with no splash screen",
-    "Camera LED torch mode at full brightness",
-    "Screen light in soft white, warm white or red",
-    "Red screen light preserves night-adapted vision",
-    "International Morse SOS signal, one tap to start and stop",
-    "Adjustable 1-20 Hz strobe gated behind a deliberate long-press",
-    "Auto-off timer with 2, 5, 10 and 20 minute options",
-    "Home screen widget for light without opening the app",
-    "Quick Settings tile on Android",
-    "High-contrast accessible interface for one-handed use",
-    "No internet permission requested at all",
-    "No ads, no in-app purchases, no subscriptions",
-    "No analytics, no telemetry, no third-party SDKs"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "OneTap - El feneri & SOS",
+      "alternateName": [
+        "OneTap - Flashlight & SOS",
+        "OneTap Flashlight"
+      ],
+      "description": "OneTap Flashlight, Çek geliştirici lapnito.cz s.r.o. tarafından iPhone ve Android için yapılmış ücretsiz bir uygulamadır.",
+      "inLanguage": "tr",
+      "operatingSystem": "iOS 14.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/onetap-flashlight-sos/id6760909926"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "tr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight ücretsiz mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. İndirmesi ücretsizdir; uygulama içi satın alma ve abonelik yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight çevrimdışı çalışır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Temel özellikler internet bağlantısı olmadan çalışır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight reklam gösterir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır, uygulama reklam göstermez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Verilerime ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Verileriniz telefonunuzda kalır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight hangi telefonlarda çalışır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 14.0 veya üzeri sürüme sahip iPhone. Google Play üzerinden Android telefonlar."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Çekya'da ❤️ ile yapıldı — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

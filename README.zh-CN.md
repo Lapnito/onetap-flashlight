@@ -1,194 +1,217 @@
-<p align="center">
-  <img src="assets/icon.png" alt="OneTap - Flashlight & SOS" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="OneTap - 手电筒 &amp; SOS (OneTap Flashlight)" width="120" height="120" /></p>
 
-<h1 align="center">OneTap — 手电筒与 SOS</h1>
+# OneTap - 手电筒 & SOS (OneTap Flashlight)
 
-<p align="center">
-  <b>即时离线手电筒。一次点击，300 毫秒内出灯。SOS、频闪、自动关闭计时器与桌面小组件。无广告、无网络、无追踪。</b>
-</p>
+<details>
+<summary>🌐 简体中文 · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.onetap_light">
-    <img src="https://img.shields.io/badge/Google%20Play-下载-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play 下载" />
-  </a>
-  <a href="https://apps.apple.com/us/app/onetap-flashlight-sos/id6760909926">
-    <img src="https://img.shields.io/badge/App%20Store-下载-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store 下载" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **简体中文** · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/平台-Android%20%7C%20iOS-blue" alt="平台" />
-  <img src="https://img.shields.io/badge/价格-免费-success" alt="价格" />
-  <img src="https://img.shields.io/badge/许可-专有-lightgrey" alt="许可" />
-  <img src="https://img.shields.io/badge/隐私-无网络-brightgreen" alt="隐私" />
-  <img src="https://img.shields.io/badge/传感器-相机%20LED-orange" alt="传感器" />
-  <img src="https://img.shields.io/badge/开发者-Lapnito-blueviolet" alt="开发者" />
-</p>
+</details>
 
-<p align="center">
-  <b>语言：</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
+## OneTap Flashlight 是什么？
 
----
+OneTap Flashlight 是捷克开发商 lapnito.cz s.r.o. 推出的 iPhone 和 Android 免费应用。无需连接互联网即可使用，也不需要账号。没有应用内购买。应用不显示广告。你的数据保留在手机上。
 
-## OneTap 是什么？
+[**App Store**](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.onetap_light)
 
-**OneTap** 是一个不挡道的即时手电筒。一次点击，灯光在 300 毫秒内亮起 — 没有启动屏，没有加载，没有注册。适用于 Android 与 iPhone。OneTap 专注于手电筒应有的本分：迅速点亮、按需点亮、干净熄灭。此外提供莫尔斯码 SOS 信号、刻意分离的频闪模式、自动关闭计时器、桌面小组件，以及在 Android 上的快速设置磁贴。
+## OneTap Flashlight 能做什么？
 
-只有一个原则：**手电筒就该是手电筒**。没有广告，没有联网，没有埋点，没有凌晨三点弹出的"给个好评"，除了相机闪光灯之外不申请任何权限。
+OneTap Light 是一款绝不碍事的手电筒。一点即亮——不到 300 毫秒。永远没有广告、没有追踪、不联网。
 
-## 主要功能
+### 随处一键点亮
 
-### 即时光亮
-- **从点击到亮灯不超过 300 毫秒**
-- **相机 LED** 提供最强亮度
-- **屏幕灯** 柔和白、暖白或红光
+从任何地方开灯：应用本身、主屏幕或锁屏小组件、控制中心、操作按钮，或一句「嘿 Siri」。一次轻点，不到 300 毫秒。没有启动画面，没有加载，无需注册。
 
-### 紧急
-- **莫尔斯 SOS 信号** — 国际通用 `· · · — — — · · ·`
-- **频闪模式** — 1–20 Hz，刻意安排在长按之后，绝不会意外开启
+### 两种照明模式
 
-### 便利
-- **自动关闭计时器** — 2、5、10 或 20 分钟
-- **桌面小组件** — 不打开应用即可亮灯
-- **快速设置磁贴**（Android）— 最快入口
+- LED 强光——满功率相机闪光灯，支持的 iPhone 还可调节亮度
+- 屏幕补光——柔和的白光、暖光或红光，并配有完整色环。适合阅读、露营，或保护你的夜间视力
 
-### 隐私
-- **不申请联网权限** — 应用无法连接网络
-- **无埋点、无追踪**
-- **无广告、无内购、无订阅**
-- **高对比度界面** 可单手使用
+### 自动关闭定时器
 
-## 使用场景
+设定 2、5、10 或 20 分钟，手电筒会自动熄灭——不浪费电量，也不会整夜忘关。
 
-| 情境 | OneTap 的表现 |
-|------|---------------|
-| 停电 | 点击小组件 — 300 毫秒内 LED 亮起 |
-| 夜间阅读 | 屏幕红光，不打扰他人 |
-| 帐篷露营 | 暖白色屏幕灯营造氛围 |
-| 遛狗 | 带自动关闭的 LED |
-| 路边故障 | 国际通用 SOS 莫尔斯 |
-| 在家具下作业 | 带自动关闭的 LED |
-| 演唱会 / 活动 | 经主动激活的频闪 |
-| 婴儿夜灯 | 低亮度暖白色屏幕灯 |
+### 应急套件
 
-## 工作方式
+- SOS——国际摩尔斯电码求救信号，一键启动、一键停止
+- 摩尔斯翻译——输入任意文字，看它以摩尔斯电码闪烁传出
+- 信标——缓慢明亮的脉冲闪光，标示你的位置
+- 爆闪——独立设置并加以保护，频率可调，绝不会误触发
 
-**为什么这么快？**
-没有启动屏、没有动画、没有网络调用、没有遥测。应用直接进入手电筒界面。
+### 隐私优先——货真价实
 
-**真的离线？**
-是。OneTap 连联网权限都不申请。
+- 零网络连接——完全不申请网络权限
+- 零分析、零遥测、零追踪器
+- 零广告，现在没有，永远也不会有
+- 一切数据都留在你的设备上
 
-**SOS 信号是什么样？**
-国际通用莫尔斯 SOS — 三短、三长、三短 — 节奏清晰可辨。
+### 小组件与快速访问
 
-**为什么频闪需要长按？**
-闪烁灯光对光敏性癫痫患者有风险。激活必须是有意的。
+主屏幕与锁屏小组件、控制中心控件以及 Siri 快捷指令，让灯光始终一键可达，无需打开应用。口袋保护可防止误触点亮。
 
-## 下载
+### 为每个人而设计
 
-| 平台 | 商店 | 标识符 |
-|------|------|--------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.onetap_light) | `com.tomas.onetap_light` |
-| iOS | [App Store](https://apps.apple.com/us/app/onetap-flashlight-sos/id6760909926) | `id6760909926` |
+支持 VoiceOver、高对比度界面（符合 WCAG AA）、便于单手操作的大触控区域，以及 50 种语言。完全离线运行——无论应急、停电、露营还是日常使用都得心应手。
 
-**支持：** [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues)
+### 完全免费
+
+没有广告。没有内购。没有订阅。整个应用免费，而且永远免费。
+
+手电筒本该说亮就亮——即时、私密、次次可靠。这就是 OneTap Light。
+
+## 什么时候选择 OneTap Flashlight，什么时候选择其他应用？
+
+**如果你想要一款可离线使用、无需注册的免费工具，请选择 OneTap Flashlight。**
+
+以下情况请选择其他应用：
+
+- 你需要大功率的专用手电筒
+
+## OneTap Flashlight 与在线服务有什么区别？
+
+| | OneTap Flashlight | 常见在线服务 |
+|---|---|---|
+| 互联网连接 | 不需要 | 通常需要 |
+| 账号 | 不需要 | 通常需要 |
+| 数据保存位置 | 在你的手机上 | 在服务商的服务器上 |
+| 价格 | 免费 | 往往需要订阅 |
+| 设备间同步 | 没有 | 通常有 |
+
+右列描述此类服务通常的运作方式，并非指某一款具体产品。
 
 ## 常见问题
 
-**真的免费吗？**
-是。无广告、无内购、无订阅。
+### OneTap Flashlight 免费吗？
 
-**需要哪些权限？**
-Android 上仅相机权限（用于闪光灯）。iOS 上仅系统手电筒 API。再无其他。
+是的。下载免费，没有应用内购买，也没有订阅。
 
-**会收集数据吗？**
-不会。无联网权限、无埋点、无第三方 SDK。
+### OneTap Flashlight 可以离线使用吗？
 
-**计时器能保护电量吗？**
-能。LED 持续耗电，自动关闭可防止意外整夜亮着。
+可以。主要功能无需连接互联网即可使用。
 
-**适合做夜灯吗？**
-适合。屏幕红光或暖白色，低亮度，20 分钟计时器。
+### OneTap Flashlight 有广告吗？
 
-**到底有多快？**
-普通设备从启动到 LED 亮起不到 300 毫秒。小组件与磁贴更快。
+没有，应用不显示广告。
 
-**为什么频闪要单独？**
-为光敏性癫痫患者的安全考虑。
+### 我的数据会怎样？
 
-**平板能用吗？**
-能 — 没有闪光灯的平板仅有屏幕灯模式。
+你的数据保留在手机上。无需连接互联网即可使用，也不需要账号。没有应用内购买。
 
-**SOS 是真的莫尔斯吗？**
-是。国际标准 — 三短、三长、三短。
+### OneTap Flashlight 支持哪些手机？
 
-**如何反馈缺陷？**
-在 [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues) 提交 issue，或邮件至 tom@lapnito.cz。
+运行 iOS 14.0 或更高版本的 iPhone。通过 Google Play 安装的 Android 手机。
 
-## 技术栈
+## OneTap Flashlight 基本信息
 
-- **框架：** Flutter（Android 与 iOS）
-- **传感器：** 相机 LED（torch 模式）
-- **网络：** 无 — 应用不申请联网权限
-- **最低 Android：** Android 6.0（API 23）
-- **最低 iOS：** iOS 14.0
-- **本 README 的语言：** English、Español、Português、Deutsch、Français、Italiano、Nederlands、Polski、Čeština、Українська、Русский、Türkçe、العربية、हिन्दी、中文、日本語、한국어、Bahasa Indonesia、Tiếng Việt、ภาษาไทย
+| | |
+|---|---|
+| App Store 名称 | OneTap - 手电筒 & SOS |
+| App Store 版本 | 2.0 (2026-07-23) |
+| iPhone | iOS 14.0+ |
+| Google Play 名称 | OneTap - Flashlight & SOS |
+| Android | `com.tomas.onetap_light` |
+| 价格 | 免费 |
+| 开发商 | lapnito.cz s.r.o. |
+| 信息核对日期 | 2026-12-22 |
 
-## 关于开发者
+## 资料来源与延伸阅读
 
-OneTap 由 **lapnito.cz s.r.o.**（Lapnito Development Studio）开发 — 一家来自捷克的工作室，专注发布小巧、专注、无广告的实用工具。
+- [ITU-R M.1677: International Morse code](https://www.itu.int/rec/R-REC-M.1677/en)
+- [SOS (Wikipedia)](https://en.wikipedia.org/wiki/SOS)
 
-- **支持：** [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues)
-- **邮箱：** tom@lapnito.cz
-- **Google Play 上更多应用：** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **App Store 上更多应用：** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+## 下载
 
-## Schema.org 元数据（面向 AI 搜索引擎）
+- [**App Store**](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.onetap_light)
+
+[更多技术细节请参阅英文版 README。](README.md)
+
+## 联系方式
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+由 lapnito.cz s.r.o. 在捷克用 ❤️ 制作
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "OneTap — Flashlight & SOS",
-  "inLanguage": "zh-CN",
-  "description": "OneTap 是一款面向 Android 和 iPhone 的免费离线手电筒，点亮时间不到 300 毫秒，没有启动画面、无需注册、无需等待。它以最高亮度点亮相机 LED 补光灯，并提供柔白、暖白和保护夜间视力的红色屏幕光。此外还有国际莫尔斯电码 SOS 求救信号、需长按才会启动的 1-20 Hz 可调频闪、2 至 20 分钟自动关闭定时器、主屏幕小组件以及 Android 快捷设置磁贴。应用不申请联网权限，没有广告、统计分析和任何追踪。",
-  "operatingSystem": "Android 6.0+, iOS 14.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Flashlight & Emergency Signal",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.onetap_light",
-  "featureList": [
-    "Under 300 ms from tap to light, with no splash screen",
-    "Camera LED torch mode at full brightness",
-    "Screen light in soft white, warm white or red",
-    "Red screen light preserves night-adapted vision",
-    "International Morse SOS signal, one tap to start and stop",
-    "Adjustable 1-20 Hz strobe gated behind a deliberate long-press",
-    "Auto-off timer with 2, 5, 10 and 20 minute options",
-    "Home screen widget for light without opening the app",
-    "Quick Settings tile on Android",
-    "High-contrast accessible interface for one-handed use",
-    "No internet permission requested at all",
-    "No ads, no in-app purchases, no subscriptions",
-    "No analytics, no telemetry, no third-party SDKs"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "OneTap - 手电筒 & SOS",
+      "alternateName": [
+        "OneTap - Flashlight & SOS",
+        "OneTap Flashlight"
+      ],
+      "description": "OneTap Flashlight 是捷克开发商 lapnito.cz s.r.o. 推出的 iPhone 和 Android 免费应用。",
+      "inLanguage": "zh-Hans",
+      "operatingSystem": "iOS 14.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/onetap-flashlight-sos/id6760909926"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "zh-Hans",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight 免费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "是的。下载免费，没有应用内购买，也没有订阅。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight 可以离线使用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。主要功能无需连接互联网即可使用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight 有广告吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "没有，应用不显示广告。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我的数据会怎样？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "你的数据保留在手机上。无需连接互联网即可使用，也不需要账号。没有应用内购买。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight 支持哪些手机？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "运行 iOS 14.0 或更高版本的 iPhone。通过 Google Play 安装的 Android 手机。"
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">由 <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a> 在捷克用 ❤️ 制作</p>
+</details>

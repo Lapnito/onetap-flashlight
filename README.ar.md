@@ -1,198 +1,217 @@
-<p align="center">
-  <img src="assets/icon.png" alt="OneTap - Flashlight & SOS" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="OneTap - كشاف وSOS (OneTap Flashlight)" width="120" height="120" /></p>
 
-<div dir="rtl">
+# OneTap - كشاف وSOS (OneTap Flashlight)
 
-<h1 align="center">OneTap — مصباح يدوي وSOS</h1>
+<details>
+<summary>🌐 العربية · 45</summary>
 
-<p align="center">
-  <b>مصباح فوري يعمل دون اتصال. لمسة واحدة، الإضاءة في أقل من 300 مللي ثانية. إشارة SOS، وضع وميض، مؤقت إيقاف تلقائي وأداة الشاشة الرئيسية. بدون إعلانات، بدون إنترنت، بدون تتبع.</b>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · **العربية** · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.onetap_light">
-    <img src="https://img.shields.io/badge/Google%20Play-تنزيل-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="احصل عليه من Google Play" />
-  </a>
-  <a href="https://apps.apple.com/us/app/onetap-flashlight-sos/id6760909926">
-    <img src="https://img.shields.io/badge/App%20Store-تنزيل-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="نزّله من App Store" />
-  </a>
-</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/المنصة-Android%20%7C%20iOS-blue" alt="المنصة" />
-  <img src="https://img.shields.io/badge/السعر-مجاني-success" alt="السعر" />
-  <img src="https://img.shields.io/badge/الترخيص-ملكية-lightgrey" alt="الترخيص" />
-  <img src="https://img.shields.io/badge/الخصوصية-بدون%20إنترنت-brightgreen" alt="الخصوصية" />
-  <img src="https://img.shields.io/badge/الحساسات-LED%20الكاميرا-orange" alt="الحساسات" />
-  <img src="https://img.shields.io/badge/المطور-Lapnito-blueviolet" alt="المطور" />
-</p>
+## ما هو OneTap Flashlight؟
 
-<p align="center">
-  <b>اللغات:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
+OneTap Flashlight تطبيق مجاني على iPhone وAndroid من المطوّر التشيكي lapnito.cz s.r.o. يعمل دون اتصال بالإنترنت ولا يحتاج إلى حساب. لا توجد مشتريات داخل التطبيق. لا يعرض التطبيق إعلانات. تبقى بياناتك على هاتفك.
 
----
+[**App Store**](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.onetap_light)
 
-## ما هو OneTap؟
+## ماذا يستطيع OneTap Flashlight أن يفعل؟
 
-**OneTap** هو المصباح الفوري الذي لا يقف في طريقك. لمسة واحدة، تضاء الإضاءة في أقل من 300 مللي ثانية — لا شاشة افتتاحية، لا تحميل، لا تسجيل. متاح لـ Android وiPhone. يركز OneTap على ما يجب أن يفعله المصباح جيدًا: إضاءة سريعة، بقاء الإضاءة طوال الحاجة، وإطفاء نظيف. كما يضم إشارة SOS بشيفرة مورس، وضع وميض مفصول عمدًا، مؤقت إيقاف تلقائي، أداة شاشة رئيسية، ومربع في الإعدادات السريعة على Android.
+OneTap Light هو الكشاف الذي لا يقف في طريقك. ضغطة واحدة وضوء فوري — في أقل من 300 ملّي ثانية. بدون إعلانات، بدون تتبّع، بدون إنترنت. أبدًا.
 
-مبدأ واحد: **يجب أن يبقى المصباح مصباحًا**. لا إعلانات، لا اتصال بالإنترنت، لا تحليلات، لا نوافذ "قيّمنا" منتصف الليل، لا أذونات تتجاوز فلاش الكاميرا.
+### وصول فوري من كل مكان
 
-## أهم الميزات
+شغّل الضوء من أي مكان: من التطبيق، أو من أداة على الشاشة الرئيسية أو شاشة القفل، أو من مركز التحكّم، أو زر الإجراء، أو بقول "يا Siri". ضغطة واحدة في أقل من 300 ملّي ثانية. بدون شاشات بداية، بدون تحميل، بدون تسجيل.
 
-### إضاءة فورية
-- **أقل من 300 مللي ثانية من اللمس إلى الضوء**
-- **LED الكاميرا** لأقصى سطوع
-- **إضاءة الشاشة** بأبيض ناعم، أبيض دافئ، أو أحمر
+### وضعان للإضاءة
 
-### حالات الطوارئ
-- **إشارة SOS مورس** — النمط الدولي `· · · — — — · · ·`
-- **وضع الوميض** — 1–20 هرتز، محمي عمدًا بضغطة طويلة لكي لا يبدأ بالخطأ
+- كشاف LED — فلاش الكاميرا بكامل قوّته، مع تحكّم في السطوع على أجهزة iPhone المدعومة
+- ضوء الشاشة — أبيض ناعم أو دافئ أو أحمر، مع عجلة ألوان كاملة. مثالي للقراءة أو التخييم أو الحفاظ على رؤيتك الليلية
 
-### الراحة
-- **مؤقت إيقاف تلقائي** — 2، 5، 10 أو 20 دقيقة
-- **أداة الشاشة الرئيسية** — تشغيل الإضاءة دون فتح التطبيق
-- **مربع الإعدادات السريعة** (Android) — أسرع وصول
+### مؤقّت الإطفاء التلقائي
 
-### الخصوصية
-- **لا إذن إنترنت** — لا يمكن للتطبيق الاتصال بالشبكة
-- **لا تحليلات، لا تتبع**
-- **لا إعلانات، لا مشتريات، لا اشتراك**
-- **واجهة عالية التباين** للاستخدام بيد واحدة
+اضبط 2 أو 5 أو 10 أو 20 دقيقة وينطفئ الكشاف من تلقاء نفسه — لا بطارية مهدورة، ولا ضوء يبقى مضاءً طوال الليل.
 
-## حالات الاستخدام
+### حزمة الطوارئ
 
-| الحالة | ماذا يفعل OneTap |
-|--------|-------------------|
-| انقطاع الكهرباء | المس الأداة — LED في أقل من 300 مللي ثانية |
-| القراءة ليلًا | إضاءة شاشة حمراء دون إزعاج الآخرين |
-| التخييم في خيمة | أبيض دافئ للأجواء |
-| تنزه الكلب | LED مع إيقاف تلقائي |
-| طوارئ على الطريق | SOS مورس الدولي |
-| العمل أسفل الأثاث | LED مع إيقاف تلقائي |
-| الحفلات | وميض بتنشيط مقصود |
-| إضاءة ليلية للأطفال | أبيض دافئ بإضاءة منخفضة |
+- SOS — إشارة مورس الدولية، ضغطة واحدة للبدء والإيقاف
+- مترجم مورس — اكتب أي رسالة وشاهدها تومض بشيفرة مورس
+- منارة — نبضة بطيئة وساطعة لتحديد موقعك
+- ستروب — منفصل ومحمي بحاجز، بتردّد قابل للضبط، لا يعمل بالخطأ أبدًا
 
-## كيف يعمل
+### الخصوصية أولًا — فعليًّا
 
-**لماذا بهذه السرعة؟**
-لا شاشة افتتاحية، لا رسوم متحركة، لا اتصال شبكة، لا قياس عن بُعد. التطبيق يبدأ مباشرة في واجهة المصباح.
+- صفر اتصال بالإنترنت — لا صلاحية شبكة على الإطلاق
+- صفر تحليلات أو قياسات أو أدوات تتبّع
+- صفر إعلانات، الآن وإلى الأبد
+- كل شيء يبقى على جهازك
 
-**هل هو حقًا دون اتصال؟**
-نعم. OneTap لا يطلب حتى إذن الإنترنت.
+### الأدوات والوصول السريع
 
-**ما شكل نمط SOS؟**
-SOS الدولي بشيفرة مورس — ثلاث قصيرة، ثلاث طويلة، ثلاث قصيرة — بإيقاع مميز.
+أدوات الشاشة الرئيسية وشاشة القفل، وعنصر مركز التحكّم، واختصارات Siri تجعل الضوء على بُعد ضغطة واحدة دون فتح التطبيق. حماية الجيب تمنع التشغيل غير المقصود.
 
-**لماذا الوميض خلف ضغطة طويلة؟**
-الأضواء الومّاضة قد تكون خطرًا على المصابين بالصرع الحساس للضوء. التفعيل يجب أن يكون مقصودًا.
+### مصمّم للجميع
 
-## التنزيل
+دعم VoiceOver، وواجهة عالية التباين (WCAG AA)، وأهداف لمس كبيرة تُستخدم بيد واحدة، و50 لغة. يعمل بلا إنترنت تمامًا — مثالي للطوارئ وانقطاع الكهرباء والتخييم أو الاستخدام اليومي.
 
-| المنصة | المتجر | المعرف |
-|--------|--------|--------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.onetap_light) | `com.tomas.onetap_light` |
-| iOS | [App Store](https://apps.apple.com/us/app/onetap-flashlight-sos/id6760909926) | `id6760909926` |
+### مجاني بالكامل
 
-**الدعم:** [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues)
+بدون إعلانات. بدون مشتريات داخل التطبيق. بدون اشتراكات. التطبيق كامل مجاني وسيبقى كذلك دائمًا.
+
+الكشاف يجب أن يعمل فحسب — فوريًّا، بخصوصية، في كل مرّة. هذا هو OneTap Light.
+
+## متى تختار OneTap Flashlight ومتى تختار تطبيقًا آخر؟
+
+**اختر OneTap Flashlight إذا أردت أداة مجانية تعمل دون اتصال ودون تسجيل.**
+
+اختر تطبيقًا آخر إذا:
+
+- كنت تحتاج إلى مصباح يدوي قوي مستقل
+
+## كيف يختلف OneTap Flashlight عن الخدمات عبر الإنترنت؟
+
+| | OneTap Flashlight | خدمة إنترنت معتادة |
+|---|---|---|
+| الاتصال بالإنترنت | غير مطلوب | مطلوب عادةً |
+| الحساب | غير مطلوب | مطلوب عادةً |
+| مكان حفظ البيانات | على هاتفك | على خوادم المزوّد |
+| السعر | مجاني | غالبًا اشتراك |
+| المزامنة بين الأجهزة | لا | عادةً نعم |
+
+يصف العمود الثاني طريقة العمل المعتادة لهذه الخدمات، وليس منتجًا بعينه.
 
 ## الأسئلة الشائعة
 
-**هل التطبيق مجاني فعلًا؟**
-نعم. لا إعلانات ولا مشتريات ولا اشتراكات.
+### هل OneTap Flashlight مجاني؟
 
-**ما الأذونات المطلوبة؟**
-على Android فقط الوصول للكاميرا (لإضاءة الفلاش). على iOS واجهة برمجة المصباح في النظام. لا شيء آخر.
+نعم. التنزيل مجاني، دون مشتريات داخل التطبيق ودون اشتراك.
 
-**هل يجمع البيانات؟**
-لا. لا إذن إنترنت، لا تحليلات، لا حزم SDK لطرف ثالث.
+### هل يعمل OneTap Flashlight دون اتصال؟
 
-**هل يحمي المؤقت البطارية؟**
-نعم. LED يستهلك الطاقة حتى لو لم تنتبه — الإيقاف التلقائي يضمن ألا يبقى مضاءً عن طريق الخطأ.
+نعم. تعمل الوظائف الأساسية دون اتصال بالإنترنت.
 
-**هل يصلح كإضاءة ليلية؟**
-نعم. إضاءة شاشة بأحمر أو أبيض دافئ بسطوع منخفض، مؤقت 20 دقيقة.
+### هل يعرض OneTap Flashlight إعلانات؟
 
-**كم سرعته فعلًا؟**
-أقل من 300 مللي ثانية من التشغيل إلى إضاءة LED على أجهزة عادية. الأداة والمربع أسرع.
+لا، لا يعرض التطبيق إعلانات.
 
-**لماذا الوميض منفصل؟**
-لسلامة المصابين بالصرع الحساس للضوء.
+### ماذا يحدث لبياناتي؟
 
-**هل يعمل على الأجهزة اللوحية؟**
-نعم — اللوحيات بدون فلاش لها فقط أوضاع إضاءة الشاشة.
+تبقى بياناتك على هاتفك. يعمل دون اتصال بالإنترنت ولا يحتاج إلى حساب. لا توجد مشتريات داخل التطبيق.
 
-**هل SOS مورس حقيقي؟**
-نعم. النمط الدولي القياسي — ثلاث قصيرة، ثلاث طويلة، ثلاث قصيرة.
+### على أي هواتف يعمل OneTap Flashlight؟
 
-**كيف أبلّغ عن خطأ؟**
-افتح issue على [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues) أو راسل tom@lapnito.cz.
+iPhone بنظام iOS 14.0 أو أحدث. هواتف Android عبر Google Play.
 
-## التقنية
+## حقائق عن OneTap Flashlight
 
-- **الإطار:** Flutter (لـ Android وiOS)
-- **الحساسات:** LED الكاميرا (وضع torch)
-- **الشبكة:** لا شيء — التطبيق لا يطلب إذن إنترنت
-- **الحد الأدنى لأندرويد:** Android 6.0 (API 23)
-- **الحد الأدنى لـ iOS:** iOS 14.0
-- **لغات هذا README:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
+| | |
+|---|---|
+| الاسم في App Store | OneTap - كشاف وSOS |
+| الإصدار في App Store | 2.0 (2026-07-23) |
+| iPhone | iOS 14.0+ |
+| الاسم في Google Play | OneTap - Flashlight & SOS |
+| Android | `com.tomas.onetap_light` |
+| السعر | مجاني |
+| المطوّر | lapnito.cz s.r.o. |
+| تاريخ التحقق من الحقائق | 2026-12-22 |
 
-## عن المطور
+## المصادر وقراءة إضافية
 
-OneTap من تطوير **lapnito.cz s.r.o.** (Lapnito Development Studio) — استوديو تشيكي ينشر أدوات صغيرة مركّزة وخالية من الإعلانات.
+- [ITU-R M.1677: International Morse code](https://www.itu.int/rec/R-REC-M.1677/en)
+- [SOS (Wikipedia)](https://en.wikipedia.org/wiki/SOS)
 
-- **الدعم:** [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues)
-- **البريد:** tom@lapnito.cz
-- **مزيد من التطبيقات في Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **مزيد من التطبيقات في App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+## التنزيل
 
-## بيانات Schema.org الوصفية (لمحركات البحث بالذكاء الاصطناعي)
+- [**App Store**](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.onetap_light)
+
+[توجد تفاصيل تقنية إضافية في ملف README بالإنجليزية.](README.md)
+
+## التواصل
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+صُنع بـ ❤️ في التشيك من lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "OneTap — Flashlight & SOS",
-  "inLanguage": "ar",
-  "description": "OneTap مصباح يدوي مجاني يعمل دون إنترنت على أندرويد وآيفون، ويضيء في أقل من 300 مللي ثانية بلا شاشة بداية ولا تسجيل ولا انتظار. يشغّل مصباح LED الخاص بالكاميرا بأقصى سطوع، ويوفّر أيضًا إضاءة من الشاشة بالأبيض الناعم أو الأبيض الدافئ أو الأحمر الذي يحافظ على الرؤية الليلية. يضم إشارة استغاثة SOS بشيفرة مورس الدولية، ووميضًا قابلاً للضبط بين 1 و20 هرتز لا يبدأ إلا بضغطة مطوّلة متعمّدة، ومؤقّت إطفاء تلقائي من دقيقتين إلى عشرين دقيقة، وأداة على الشاشة الرئيسية، ومربعًا في الإعدادات السريعة لأندرويد. لا يطلب إذن الإنترنت ولا يحتوي على إعلانات أو تحليلات أو تتبّع.",
-  "operatingSystem": "Android 6.0+, iOS 14.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Flashlight & Emergency Signal",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.onetap_light",
-  "featureList": [
-    "Under 300 ms from tap to light, with no splash screen",
-    "Camera LED torch mode at full brightness",
-    "Screen light in soft white, warm white or red",
-    "Red screen light preserves night-adapted vision",
-    "International Morse SOS signal, one tap to start and stop",
-    "Adjustable 1-20 Hz strobe gated behind a deliberate long-press",
-    "Auto-off timer with 2, 5, 10 and 20 minute options",
-    "Home screen widget for light without opening the app",
-    "Quick Settings tile on Android",
-    "High-contrast accessible interface for one-handed use",
-    "No internet permission requested at all",
-    "No ads, no in-app purchases, no subscriptions",
-    "No analytics, no telemetry, no third-party SDKs"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "OneTap - كشاف وSOS",
+      "alternateName": [
+        "OneTap - Flashlight & SOS",
+        "OneTap Flashlight"
+      ],
+      "description": "OneTap Flashlight تطبيق مجاني على iPhone وAndroid من المطوّر التشيكي lapnito.cz s.r.o.",
+      "inLanguage": "ar",
+      "operatingSystem": "iOS 14.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/onetap-flashlight-sos/id6760909926"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ar",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "هل OneTap Flashlight مجاني؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. التنزيل مجاني، دون مشتريات داخل التطبيق ودون اشتراك."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يعمل OneTap Flashlight دون اتصال؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. تعمل الوظائف الأساسية دون اتصال بالإنترنت."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يعرض OneTap Flashlight إعلانات؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "لا، لا يعرض التطبيق إعلانات."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ماذا يحدث لبياناتي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تبقى بياناتك على هاتفك. يعمل دون اتصال بالإنترنت ولا يحتاج إلى حساب. لا توجد مشتريات داخل التطبيق."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "على أي هواتف يعمل OneTap Flashlight؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone بنظام iOS 14.0 أو أحدث. هواتف Android عبر Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">صُنع بـ ❤️ في جمهورية التشيك بواسطة <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
-
-</div>
+</details>

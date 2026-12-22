@@ -1,194 +1,217 @@
-<p align="center">
-  <img src="assets/icon.png" alt="OneTap - Flashlight & SOS" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="OneTap - टॉर्च &amp; SOS (OneTap Flashlight)" width="120" height="120" /></p>
 
-<h1 align="center">OneTap — टॉर्च और SOS</h1>
+# OneTap - टॉर्च & SOS (OneTap Flashlight)
 
-<p align="center">
-  <b>तत्काल ऑफ़लाइन टॉर्च। एक टैप, 300 ms में रोशनी। SOS, स्ट्रोब, ऑटो-ऑफ़ टाइमर और होम स्क्रीन विजेट। न विज्ञापन, न इंटरनेट, न ट्रैकिंग।</b>
-</p>
+<details>
+<summary>🌐 हिन्दी · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.onetap_light">
-    <img src="https://img.shields.io/badge/Google%20Play-डाउनलोड-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play से प्राप्त करें" />
-  </a>
-  <a href="https://apps.apple.com/us/app/onetap-flashlight-sos/id6760909926">
-    <img src="https://img.shields.io/badge/App%20Store-डाउनलोड-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store से डाउनलोड" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · **हिन्दी** · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/प्लेटफ़ॉर्म-Android%20%7C%20iOS-blue" alt="प्लेटफ़ॉर्म" />
-  <img src="https://img.shields.io/badge/मूल्य-मुफ़्त-success" alt="मूल्य" />
-  <img src="https://img.shields.io/badge/लाइसेंस-स्वामित्व-lightgrey" alt="लाइसेंस" />
-  <img src="https://img.shields.io/badge/गोपनीयता-इंटरनेट%20नहीं-brightgreen" alt="गोपनीयता" />
-  <img src="https://img.shields.io/badge/सेंसर-कैमरा%20LED-orange" alt="सेंसर" />
-  <img src="https://img.shields.io/badge/डेवलपर-Lapnito-blueviolet" alt="डेवलपर" />
-</p>
+</details>
 
-<p align="center">
-  <b>भाषाएँ:</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
+## OneTap Flashlight क्या है?
 
----
+OneTap Flashlight, चेक डेवलपर lapnito.cz s.r.o. का iPhone और Android के लिए एक मुफ़्त ऐप है। यह इंटरनेट कनेक्शन के बिना चलता है और खाते की ज़रूरत नहीं है। ऐप में कोई खरीदारी नहीं है। ऐप विज्ञापन नहीं दिखाता। आपका डेटा आपके फ़ोन पर ही रहता है।
 
-## OneTap क्या है?
+[**App Store**](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.onetap_light)
 
-**OneTap** एक तत्काल टॉर्च है जो रास्ते में नहीं आती। एक टैप और रोशनी 300 मिलीसेकंड से कम में चालू — कोई स्प्लैश स्क्रीन नहीं, कोई लोडिंग नहीं, कोई साइन-अप नहीं। Android और iPhone दोनों के लिए उपलब्ध। OneTap बस वही करती है जो एक टॉर्च को अच्छी तरह से करना चाहिए: तेज़ी से जलना, ज़रूरत भर जलते रहना, साफ़ बंद होना। इसके अलावा मोर्स कोड में SOS सिग्नल, अलग से सुरक्षित किया गया स्ट्रोब मोड, ऑटो-ऑफ़ टाइमर, होम स्क्रीन विजेट, और Android पर क्विक सेटिंग्स टाइल मिलती है।
+## OneTap Flashlight क्या कर सकता है?
 
-एक ही सिद्धांत: **टॉर्च टॉर्च ही रहे**। न विज्ञापन, न इंटरनेट कनेक्शन, न एनालिटिक्स, न रात 3 बजे "रेटिंग दीजिए" पॉप-अप, और कैमरा फ़्लैश के अलावा कोई परमिशन नहीं।
+OneTap Light वह टॉर्च है जो आपके रास्ते में नहीं आती। एक टैप, तुरंत रोशनी — 300 मिलीसेकंड से भी कम में। कोई विज्ञापन नहीं, कोई ट्रैकिंग नहीं, कोई इंटरनेट नहीं। कभी नहीं।
 
-## मुख्य विशेषताएँ
+### हर जगह तुरंत पहुँच
 
-### तत्काल रोशनी
-- **टैप से रोशनी तक 300 ms से कम**
-- **कैमरा LED** अधिकतम चमक के लिए
-- **स्क्रीन लाइट** सॉफ्ट सफ़ेद, गर्म सफ़ेद या लाल
+रोशनी कहीं से भी चालू करें: ऐप से, होम स्क्रीन या लॉक स्क्रीन विजेट से, कंट्रोल सेंटर से, एक्शन बटन से, या "Hey Siri" से। एक टैप, 300 मिलीसेकंड से कम। कोई स्प्लैश स्क्रीन नहीं, कोई लोडिंग नहीं, कोई साइन-अप नहीं।
 
-### आपातकाल
-- **मोर्स SOS सिग्नल** — अंतर्राष्ट्रीय पैटर्न `· · · — — — · · ·`
-- **स्ट्रोब मोड** — 1–20 Hz, जान-बूझकर लंबे प्रेस के पीछे ताकि कभी ग़लती से चालू न हो
+### दो लाइट मोड
 
-### सुविधा
-- **ऑटो-ऑफ़ टाइमर** — 2, 5, 10 या 20 मिनट
-- **होम स्क्रीन विजेट** — ऐप खोले बिना रोशनी
-- **क्विक सेटिंग्स टाइल** (Android) — सबसे तेज़ पहुँच
+- LED टॉर्च — पूरी ताकत वाली कैमरा फ्लैश, सपोर्टेड iPhone पर अब एडजस्टेबल ब्राइटनेस के साथ
+- स्क्रीन लाइट — हल्की सफेद, गर्म या लाल रोशनी, साथ में पूरा कलर व्हील। पढ़ने, कैंपिंग या रात की नज़र बनाए रखने के लिए बढ़िया
 
-### गोपनीयता
-- **इंटरनेट परमिशन नहीं** — ऐप नेटवर्क से कनेक्ट नहीं हो सकती
-- **कोई एनालिटिक्स नहीं, कोई ट्रैकिंग नहीं**
-- **कोई विज्ञापन नहीं, कोई ख़रीदारी नहीं, कोई सब्सक्रिप्शन नहीं**
-- **हाई-कंट्रास्ट इंटरफ़ेस** एक हाथ से उपयोग के लिए
+### ऑटो-ऑफ टाइमर
 
-## उपयोग के परिदृश्य
+2, 5, 10 या 20 मिनट सेट करें और आपकी टॉर्च खुद-ब-खुद बंद हो जाएगी — न बैटरी बर्बाद, न रात भर जलती टॉर्च।
 
-| स्थिति | OneTap क्या करता है |
-|--------|----------------------|
-| बिजली गुल | विजेट टैप — 300 ms से कम में LED |
-| रात में पढ़ना | लाल स्क्रीन लाइट, दूसरों को परेशान किए बिना |
-| टेंट में कैंपिंग | माहौल के लिए गर्म सफ़ेद |
-| कुत्ते के साथ सैर | ऑटो-ऑफ़ के साथ LED |
-| सड़क पर आपातकाल | अंतर्राष्ट्रीय SOS मोर्स |
-| फ़र्नीचर के नीचे काम | ऑटो-ऑफ़ के साथ LED |
-| कॉन्सर्ट / इवेंट | जान-बूझकर सक्रिय किया गया स्ट्रोब |
-| बच्चों की नाइट लाइट | कम चमक का गर्म सफ़ेद |
+### इमरजेंसी सूट
 
-## यह कैसे काम करता है
+- SOS — अंतरराष्ट्रीय मोर्स कोड संकेत, एक टैप में शुरू और बंद
+- मोर्स ट्रांसलेटर — कोई भी संदेश टाइप करें और उसे मोर्स में चमकते देखें
+- बीकन — अपनी जगह बताने के लिए धीमी, तेज़ रोशनी की पल्स
+- स्ट्रोब — जान-बूझकर अलग और सुरक्षित रखा गया, एडजस्टेबल फ्रीक्वेंसी, गलती से कभी चालू नहीं होता
 
-**इतना तेज़ क्यों?**
-कोई स्प्लैश नहीं, कोई एनिमेशन नहीं, कोई नेटवर्क कॉल नहीं, कोई टेलीमेट्री नहीं। ऐप सीधे टॉर्च UI में खुलती है।
+### प्राइवेसी सबसे पहले — सच में
 
-**सच में ऑफ़लाइन?**
-हाँ। OneTap इंटरनेट परमिशन माँगता ही नहीं।
+- शून्य इंटरनेट कनेक्शन — कोई नेटवर्क अनुमति ही नहीं
+- शून्य एनालिटिक्स, टेलीमेट्री या ट्रैकर
+- शून्य विज्ञापन, अभी और हमेशा के लिए
+- सब कुछ आपके डिवाइस पर ही रहता है
 
-**SOS पैटर्न कैसा है?**
-अंतर्राष्ट्रीय मोर्स SOS — तीन छोटे, तीन लंबे, तीन छोटे — पहचानने योग्य लय में।
+### विजेट और तुरंत पहुँच
 
-**स्ट्रोब लंबे प्रेस के पीछे क्यों?**
-चमचमाती रोशनी फ़ोटोसेन्सिटिव मिर्गी वाले लोगों के लिए जोखिम हो सकती है। सक्रियता जान-बूझकर होनी चाहिए।
+होम स्क्रीन और लॉक स्क्रीन विजेट, कंट्रोल सेंटर और Siri शॉर्टकट रोशनी को एक टैप दूर रखते हैं — बिना ऐप खोले। पॉकेट प्रोटेक्शन गलती से चालू होने से रोकता है।
+
+### सबके लिए बना
+
+VoiceOver सपोर्ट, हाई-कॉन्ट्रास्ट इंटरफेस (WCAG AA), एक हाथ से इस्तेमाल के लिए बड़े टच टारगेट और 50 भाषाएँ। पूरी तरह ऑफलाइन काम करता है — इमरजेंसी, बिजली कटौती, कैंपिंग या रोज़मर्रा के इस्तेमाल के लिए बढ़िया।
+
+### पूरी तरह मुफ्त
+
+कोई विज्ञापन नहीं। कोई इन-ऐप खरीद नहीं। कोई सब्सक्रिप्शन नहीं। पूरा ऐप मुफ्त है और हमेशा रहेगा।
+
+एक टॉर्च को बस काम करना चाहिए — तुरंत, निजी तौर पर, हर बार। यही है OneTap Light।
+
+## OneTap Flashlight कब चुनें और कोई दूसरा ऐप कब?
+
+**अगर आपको मुफ़्त टूल चाहिए जो ऑफ़लाइन और बिना रजिस्ट्रेशन के चले, तो OneTap Flashlight चुनें।**
+
+दूसरा ऐप चुनें अगर:
+
+- आपको अलग से तेज़ टॉर्च चाहिए
+
+## OneTap Flashlight ऑनलाइन सेवाओं से कैसे अलग है?
+
+| | OneTap Flashlight | आम ऑनलाइन सेवा |
+|---|---|---|
+| इंटरनेट कनेक्शन | ज़रूरी नहीं | आम तौर पर ज़रूरी |
+| खाता | ज़रूरी नहीं | आम तौर पर ज़रूरी |
+| डेटा कहाँ रहता है | आपके फ़ोन पर | सेवा देने वाले के सर्वर पर |
+| कीमत | मुफ़्त | अक्सर सदस्यता |
+| डिवाइसों के बीच सिंक | नहीं | आम तौर पर हाँ |
+
+दायाँ कॉलम बताता है कि ऐसी सेवाएँ आम तौर पर कैसे चलती हैं, किसी एक उत्पाद के बारे में नहीं।
+
+## अक्सर पूछे जाने वाले सवाल
+
+### क्या OneTap Flashlight मुफ़्त है?
+
+हाँ। डाउनलोड मुफ़्त है, ऐप में खरीदारी या सदस्यता नहीं है।
+
+### क्या OneTap Flashlight ऑफ़लाइन चलता है?
+
+हाँ। मुख्य सुविधाएँ इंटरनेट कनेक्शन के बिना चलती हैं।
+
+### क्या OneTap Flashlight विज्ञापन दिखाता है?
+
+नहीं, ऐप विज्ञापन नहीं दिखाता।
+
+### मेरे डेटा का क्या होता है?
+
+आपका डेटा आपके फ़ोन पर ही रहता है। यह इंटरनेट कनेक्शन के बिना चलता है और खाते की ज़रूरत नहीं है। ऐप में कोई खरीदारी नहीं है।
+
+### OneTap Flashlight किन फ़ोनों पर चलता है?
+
+iOS 14.0 या उससे नए वर्शन वाला iPhone। Google Play से Android फ़ोन।
+
+## OneTap Flashlight के बारे में तथ्य
+
+| | |
+|---|---|
+| App Store में नाम | OneTap - टॉर्च & SOS |
+| App Store में वर्शन | 2.0 (2026-07-23) |
+| iPhone | iOS 14.0+ |
+| Google Play पर नाम | OneTap - Flashlight & SOS |
+| Android | `com.tomas.onetap_light` |
+| कीमत | मुफ़्त |
+| डेवलपर | lapnito.cz s.r.o. |
+| तथ्य जाँचने की तारीख | 2026-12-22 |
+
+## स्रोत और आगे पढ़ें
+
+- [ITU-R M.1677: International Morse code](https://www.itu.int/rec/R-REC-M.1677/en)
+- [SOS (Wikipedia)](https://en.wikipedia.org/wiki/SOS)
 
 ## डाउनलोड
 
-| प्लेटफ़ॉर्म | स्टोर | पहचानकर्ता |
-|-------------|-------|------------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.onetap_light) | `com.tomas.onetap_light` |
-| iOS | [App Store](https://apps.apple.com/us/app/onetap-flashlight-sos/id6760909926) | `id6760909926` |
+- [**App Store**](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.onetap_light)
 
-**सहायता:** [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues)
+[ज़्यादा तकनीकी जानकारी अंग्रेज़ी README में है।](README.md)
 
-## अक्सर पूछे जाने वाले प्रश्न
+## संपर्क
 
-**क्या ऐप वाक़ई मुफ़्त है?**
-हाँ। न विज्ञापन, न ख़रीदारी, न सब्सक्रिप्शन।
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-**किन परमिशन की ज़रूरत है?**
-Android पर सिर्फ़ कैमरा (फ़्लैश के लिए)। iOS पर सिस्टम टॉर्च API। और कुछ नहीं।
+lapnito.cz s.r.o. ने चेकिया में ❤️ से बनाया
 
-**डेटा एकत्र करता है?**
-नहीं। न इंटरनेट परमिशन, न एनालिटिक्स, न तीसरे पक्ष का SDK।
-
-**क्या टाइमर बैटरी बचाता है?**
-हाँ। LED ऊर्जा खपत करता है — ऑटो-ऑफ़ ग़लती से रोशनी छोड़ने से बचाता है।
-
-**क्या यह नाइट लाइट के लिए ठीक है?**
-हाँ। कम चमक का लाल या गर्म सफ़ेद स्क्रीन, 20 मिनट टाइमर।
-
-**असल में कितनी तेज़?**
-सामान्य हार्डवेयर पर लॉन्च से LED ऑन तक 300 ms से कम। विजेट और टाइल और भी तेज़।
-
-**स्ट्रोब अलग क्यों?**
-फ़ोटोसेन्सिटिव मिर्गी वालों की सुरक्षा के लिए।
-
-**क्या टैबलेट पर चलता है?**
-हाँ — फ़्लैश रहित टैबलेट पर सिर्फ़ स्क्रीन लाइट मोड उपलब्ध हैं।
-
-**SOS असली मोर्स है?**
-हाँ। अंतर्राष्ट्रीय मानक — तीन छोटे, तीन लंबे, तीन छोटे।
-
-**बग कैसे रिपोर्ट करें?**
-[github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues) पर issue खोलें या tom@lapnito.cz पर ईमेल करें।
-
-## तकनीक
-
-- **फ़्रेमवर्क:** Flutter (Android व iOS)
-- **सेंसर:** कैमरा LED (टॉर्च मोड)
-- **नेटवर्क:** कोई नहीं — ऐप इंटरनेट परमिशन नहीं माँगता
-- **न्यूनतम Android:** Android 6.0 (API 23)
-- **न्यूनतम iOS:** iOS 14.0
-- **इस README की भाषाएँ:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## डेवलपर के बारे में
-
-OneTap बनाया है **lapnito.cz s.r.o.** (Lapnito Development Studio) ने — एक चेक स्टूडियो जो छोटे, फ़ोकस्ड और विज्ञापन-रहित यूटिलिटी ऐप्स बनाता है।
-
-- **सहायता:** [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues)
-- **ईमेल:** tom@lapnito.cz
-- **Google Play पर अधिक ऐप्स:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **App Store पर अधिक ऐप्स:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Schema.org मेटाडेटा (AI सर्च इंजन के लिए)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "OneTap — Flashlight & SOS",
-  "inLanguage": "hi",
-  "description": "OneTap एंड्रॉइड और आईफ़ोन के लिए मुफ़्त ऑफ़लाइन टॉर्च है जो 300 मिलीसेकंड से भी कम में जल जाती है — कोई स्प्लैश स्क्रीन नहीं, कोई साइन-अप नहीं, कोई इंतज़ार नहीं। यह कैमरे की LED को पूरी चमक पर जलाती है और साथ ही स्क्रीन लाइट को सफ़ेद, गर्म सफ़ेद या रात की दृष्टि बचाने वाले लाल रंग में देती है। इसमें अंतरराष्ट्रीय मोर्स SOS संकेत, 1-20 Hz का समायोज्य स्ट्रोब जो केवल जानबूझकर लंबे प्रेस से चालू होता है, 2 से 20 मिनट का ऑटो-ऑफ़ टाइमर, होम स्क्रीन विजेट और एंड्रॉइड क्विक सेटिंग्स टाइल शामिल हैं। ऐप इंटरनेट अनुमति नहीं माँगता और इसमें विज्ञापन, एनालिटिक्स या ट्रैकिंग नहीं है।",
-  "operatingSystem": "Android 6.0+, iOS 14.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Flashlight & Emergency Signal",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.onetap_light",
-  "featureList": [
-    "Under 300 ms from tap to light, with no splash screen",
-    "Camera LED torch mode at full brightness",
-    "Screen light in soft white, warm white or red",
-    "Red screen light preserves night-adapted vision",
-    "International Morse SOS signal, one tap to start and stop",
-    "Adjustable 1-20 Hz strobe gated behind a deliberate long-press",
-    "Auto-off timer with 2, 5, 10 and 20 minute options",
-    "Home screen widget for light without opening the app",
-    "Quick Settings tile on Android",
-    "High-contrast accessible interface for one-handed use",
-    "No internet permission requested at all",
-    "No ads, no in-app purchases, no subscriptions",
-    "No analytics, no telemetry, no third-party SDKs"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "OneTap - टॉर्च & SOS",
+      "alternateName": [
+        "OneTap - Flashlight & SOS",
+        "OneTap Flashlight"
+      ],
+      "description": "OneTap Flashlight, चेक डेवलपर lapnito.cz s.r.o. का iPhone और Android के लिए एक मुफ़्त ऐप है।",
+      "inLanguage": "hi",
+      "operatingSystem": "iOS 14.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/onetap-flashlight-sos/id6760909926"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "hi",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "क्या OneTap Flashlight मुफ़्त है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। डाउनलोड मुफ़्त है, ऐप में खरीदारी या सदस्यता नहीं है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या OneTap Flashlight ऑफ़लाइन चलता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। मुख्य सुविधाएँ इंटरनेट कनेक्शन के बिना चलती हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या OneTap Flashlight विज्ञापन दिखाता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "नहीं, ऐप विज्ञापन नहीं दिखाता।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "मेरे डेटा का क्या होता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "आपका डेटा आपके फ़ोन पर ही रहता है। यह इंटरनेट कनेक्शन के बिना चलता है और खाते की ज़रूरत नहीं है। ऐप में कोई खरीदारी नहीं है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight किन फ़ोनों पर चलता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 14.0 या उससे नए वर्शन वाला iPhone। Google Play से Android फ़ोन।"
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">चेक गणराज्य में ❤️ के साथ — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

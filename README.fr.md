@@ -1,194 +1,241 @@
-<p align="center">
-  <img src="assets/icon.png" alt="OneTap - Flashlight & SOS" width="120" height="120" />
-</p>
+<p align="center"><img src="assets/icon.png" alt="OneTap - Flashlight &amp; SOS (OneTap Flashlight)" width="120" height="120" /></p>
 
-<h1 align="center">OneTap — Lampe torche & SOS</h1>
+# OneTap - Flashlight & SOS (OneTap Flashlight)
 
-<p align="center">
-  <b>La lampe torche instantanée hors ligne. Un toucher, lumière en moins de 300 ms. SOS, stroboscope, minuteur d'arrêt et widget d'écran d'accueil. Sans pub, sans Internet, sans pistage.</b>
-</p>
+<details>
+<summary>🌐 Français · 45</summary>
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.onetap_light">
-    <img src="https://img.shields.io/badge/Google%20Play-Télécharger-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Disponible sur Google Play" />
-  </a>
-  <a href="https://apps.apple.com/us/app/onetap-flashlight-sos/id6760909926">
-    <img src="https://img.shields.io/badge/App%20Store-Télécharger-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Télécharger sur l'App Store" />
-  </a>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Français** · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Plateforme-Android%20%7C%20iOS-blue" alt="Plateforme" />
-  <img src="https://img.shields.io/badge/Prix-Gratuit-success" alt="Prix : Gratuit" />
-  <img src="https://img.shields.io/badge/Licence-Propriétaire-lightgrey" alt="Licence" />
-  <img src="https://img.shields.io/badge/Confidentialité-Pas%20d'Internet-brightgreen" alt="Confidentialité" />
-  <img src="https://img.shields.io/badge/Capteurs-LED%20caméra-orange" alt="Capteurs" />
-  <img src="https://img.shields.io/badge/Développeur-Lapnito-blueviolet" alt="Développeur" />
-</p>
+</details>
 
-<p align="center">
-  <b>Langues :</b>
-  <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a>
-</p>
+## Qu'est-ce que OneTap Flashlight ?
 
----
+OneTap Flashlight est une application gratuite pour iPhone et Android, créée par le développeur tchèque lapnito.cz s.r.o. Elle fonctionne sans connexion Internet et sans compte. Il n'y a aucun achat intégré. L'application n'affiche aucune publicité. Vos données restent sur votre téléphone.
 
-## Qu'est-ce que OneTap ?
+[**App Store**](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.onetap_light)
 
-**OneTap** est la lampe torche instantanée qui ne se met jamais en travers du chemin. Un toucher, lumière en moins de 300 millisecondes — pas d'écran d'accueil, pas de chargement, pas d'inscription. Disponible sur Android et iPhone. OneTap se concentre sur l'essentiel : s'allumer vite, rester allumée le temps qu'il faut, s'éteindre proprement. L'app inclut un signal SOS en code Morse, un mode stroboscope volontairement séparé, un minuteur d'arrêt automatique, un widget d'écran d'accueil et une tuile dans les Réglages rapides Android.
+## Que peut faire OneTap Flashlight ?
 
-Un seul principe : **une lampe torche doit rester une lampe torche**. Aucune publicité, aucune connexion Internet, aucune analytique, aucun pop-up « notez-nous » à 3 heures du matin, aucune permission au-delà du flash de la caméra.
+OneTap est la lampe torche instantanée qui fonctionne hors ligne : pas d’internet, pas de publicité, pas de suivi. Un seul clic et votre lampe s’allume en moins de 300 millisecondes.
 
-## Fonctionnalités principales
+Pourquoi une application lampe torche de plus ? Parce que la plupart des applications de lampe torche sont truffées de publicités, demandent des autorisations douteuses et s’affichent sans prévenir, vous laissant dans le noir. OneTap Light, c’est tout le contraire. C’est une lampe torche rapide, simple et fiable, et rien de plus.
 
-### Lumière instantanée
-- **Moins de 300 ms entre le toucher et la lumière**
-- **LED de la caméra** pour la luminosité maximale
-- **Lumière d'écran** en blanc doux, blanc chaud ou rouge
+### ⚡ LAMPE TORCHE INSTANTANÉE EN UN SEUL CLIC
 
-### Urgence
-- **Signal SOS Morse** — schéma international `· · · — — — · · ·`
-- **Mode stroboscope** — 1 à 20 Hz, volontairement protégé par un appui long pour ne jamais s'activer par accident
+Appuyez sur le bouton, et la lumière s’allume. Pas d’écran de démarrage, pas de chargement, pas d’inscription. La lampe torche LED s’allume en moins de 300 ms. L’application lampe torche la plus rapide du marché.
 
-### Confort
-- **Minuteur automatique** — 2, 5, 10 ou 20 minutes
-- **Widget d'écran d'accueil** — allumer la lumière sans ouvrir l'app
-- **Tuile Réglages rapides** (Android) — l'accès le plus rapide
+### 🔦 DEUX MODES D’ÉCLAIRAGE
 
-### Confidentialité
-- **Aucune permission Internet** — l'app ne peut pas se connecter
-- **Aucune analytique, aucun pistage**
-- **Aucune pub, aucun achat intégré, aucun abonnement**
-- **Interface haut contraste** pour usage à une main
+- Lampe torche LED : Flash de l’appareil photo à pleine puissance pour une luminosité maximale
 
-## Cas d'usage
+- Éclairage d’écran : Lumière blanche douce, blanche chaude ou rouge de votre écran. Idéale pour lire la nuit, camper ou éviter de s'éblouir à 3 h du matin.
 
-| Scénario | Ce que fait OneTap |
-|----------|--------------------|
-| Coupure d'électricité | Toucher le widget — LED en moins de 300 ms |
-| Lecture nocturne | Lumière d'écran rouge sans déranger |
-| Camping sous tente | Blanc chaud d'ambiance |
-| Promenade du chien | LED avec arrêt automatique |
-| Panne sur le bord de la route | SOS Morse international |
-| Travaux sous un meuble | LED avec arrêt automatique |
-| Concerts / événements | Stroboscope avec activation volontaire |
-| Veilleuse pour enfants | Lumière chaude et faible |
+### ⏱️ MINUTERIE D'ARRÊT AUTOMATIQUE
 
-## Comment ça marche
+Programmez-la et n'y pensez plus. Choisissez 2, 5, 10 ou 20 minutes. Votre lampe torche s'éteint automatiquement : fini le gaspillage de batterie et les oublis pendant la nuit ! La meilleure fonction d'arrêt automatique pour économiser la batterie.
 
-**Pourquoi est-ce si rapide ?**
-Pas de splash, pas d'animation, pas d'appel réseau, pas de télémétrie. L'app démarre directement sur l'interface lampe.
+### 🆘 SIGNAL SOS
 
-**Vraiment hors ligne ?**
-Oui. OneTap ne demande même pas la permission Internet.
+Signal SOS en code Morse international (··· ——— ···). Une simple pression pour activer, une autre pour désactiver. Un signal lumineux d'urgence qui peut s'avérer crucial en cas de besoin. Utilisez-la comme lampe torche en code Morse pour signaler votre présence en cas d'urgence ou de panne de courant.
 
-**Comment fonctionne le SOS ?**
-Schéma SOS international en Morse — trois courts, trois longs, trois courts — à un rythme reconnaissable.
+### 💡 MODE STROBOSCOPIQUE
 
-**Pourquoi le stroboscope est-il sous appui long ?**
-Les lumières clignotantes peuvent déclencher des crises chez les personnes atteintes d'épilepsie photosensible. L'activation doit être volontaire.
+Mode stroboscopique disponible pour la signalisation ou les urgences. Fonctionnement distinct du mode normal : nécessite une activation explicite et une pression longue pour être activé. Fréquence réglable de 1 à 20 Hz. Impossible de l'activer accidentellement.
+
+### 📱 WIDGET D'ÉCRAN D'ACCUEIL
+
+Allumez votre lampe torche sans même ouvrir l'application. Ajoutez le widget lampe torche à votre écran d'accueil pour un accès instantané. Compatible également avec les paramètres rapides Android : ajoutez-le à votre panneau de notifications pour un accès ultra-rapide.
+
+### 🔒 LA PROTECTION DE VOTRE VIE PRIVÉE AVANT TOUT
+
+Ce n'est pas du marketing. OneTap Light est une lampe torche respectueuse de votre vie privée :
+
+- Aucune connexion Internet : aucune autorisation réseau requise
+
+- Aucune donnée analytique ni télémétrie : nous ne vous suivons pas
+
+- Zéro publicité, maintenant et pour toujours : lampe torche sans publicité garantie
+
+- Aucun traqueur, SDK ou code tiers qui envoie des données à un serveur
+
+Toutes les données sont stockées uniquement sur votre appareil : lampe torche utilisable hors ligne
+
+Votre application lampe torche ne devrait rien savoir de vous. Celle-ci ne le fait pas.
+
+### 🛡️ PROTECTION DANS VOTRE POCHE
+
+Activez la protection contre le double-clic pour éviter toute activation accidentelle dans votre poche ou votre sac. Votre lampe torche reste éteinte jusqu'à ce que vous l'activiez.
+
+### 🌍 CONÇUE POUR TOUS
+
+- Larges zones tactiles pour une utilisation facile à une main
+
+- Interface à contraste élevé
+
+- Disponible en 18 langues
+
+- Fonctionne hors ligne – idéal pour les urgences, les pannes de courant, le camping ou au quotidien
+
+- Accès rapide aux paramètres sur Android
+
+### 💯 ENTIÈREMENT GRATUIT
+
+Aucune publicité. Aucun achat intégré. Aucun abonnement. Pas de version premium. C'est une simple lampe torche : l'application est entièrement gratuite et le restera.
+
+OneTap Light : la lampe torche instantanée, rapide et hors ligne avec SOS, stroboscope, minuterie d'arrêt automatique, widget et accès rapide aux paramètres. Sans publicité, sans suivi, sans internet. Juste de la lumière.
+
+## Quand choisir OneTap Flashlight, et quand choisir une autre application ?
+
+**Choisissez OneTap Flashlight si vous voulez un outil gratuit qui fonctionne hors ligne et sans inscription.**
+
+Choisissez une autre application si :
+
+- vous avez besoin d'une lampe torche puissante dédiée
+
+## Comment OneTap Flashlight se compare-t-elle aux services en ligne ?
+
+| | OneTap Flashlight | Service en ligne classique |
+|---|---|---|
+| Connexion Internet | pas nécessaire | généralement nécessaire |
+| Compte | pas nécessaire | généralement nécessaire |
+| Lieu de stockage des données | sur votre téléphone | sur les serveurs du fournisseur |
+| Prix | gratuit | souvent un abonnement |
+| Synchronisation entre appareils | non | généralement oui |
+
+La colonne de droite décrit le fonctionnement habituel de ces services, pas un produit précis.
+
+## Questions fréquentes
+
+### OneTap Flashlight est-elle gratuite ?
+
+Oui. Le téléchargement est gratuit, sans achat intégré ni abonnement.
+
+### OneTap Flashlight fonctionne-t-elle hors ligne ?
+
+Oui. Les fonctions principales marchent sans connexion Internet.
+
+### OneTap Flashlight affiche-t-elle des publicités ?
+
+Non, l'application n'affiche aucune publicité.
+
+### Que deviennent mes données ?
+
+Vos données restent sur votre téléphone. Elle fonctionne sans connexion Internet et sans compte. Il n'y a aucun achat intégré.
+
+### Sur quels téléphones OneTap Flashlight fonctionne-t-elle ?
+
+iPhone avec iOS 14.0 ou version ultérieure. Téléphones Android via Google Play.
+
+## Informations clés sur OneTap Flashlight
+
+| | |
+|---|---|
+| Nom dans l'App Store | OneTap - Flashlight & SOS |
+| Version dans l'App Store | 2.0 (2026-07-23) |
+| iPhone | iOS 14.0+ |
+| Nom sur Google Play | OneTap - Flashlight & SOS |
+| Android | `com.tomas.onetap_light` |
+| Prix | gratuit |
+| Développeur | lapnito.cz s.r.o. |
+| Informations vérifiées le | 2026-12-22 |
+
+## Sources et lectures complémentaires
+
+- [ITU-R M.1677: International Morse code](https://www.itu.int/rec/R-REC-M.1677/en)
+- [SOS (Wikipedia)](https://en.wikipedia.org/wiki/SOS)
 
 ## Téléchargement
 
-| Plateforme | Boutique | Identifiant |
-|------------|----------|-------------|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.onetap_light) | `com.tomas.onetap_light` |
-| iOS | [App Store](https://apps.apple.com/us/app/onetap-flashlight-sos/id6760909926) | `id6760909926` |
+- [**App Store**](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.onetap_light)
 
-**Support :** [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues)
+[D'autres détails techniques figurent dans le README en anglais.](README.md)
 
-## FAQ
+## Contact
 
-**Vraiment gratuit ?**
-Oui. Pas de pub, pas d'achat intégré, pas d'abonnement.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-**Quelles permissions ?**
-Sur Android, uniquement l'accès caméra (pour le flash). Sur iOS, l'API système de la lampe torche. Rien d'autre.
+Conçu avec ❤️ en République tchèque par lapnito.cz s.r.o.
 
-**Collecte-t-il des données ?**
-Non. Pas de permission Internet, pas d'analytique, pas de SDK tiers.
-
-**Le minuteur protège-t-il la batterie ?**
-Oui. Le LED consomme même si vous l'oubliez — l'arrêt automatique évite que la lampe reste allumée par inadvertance.
-
-**Comme veilleuse ?**
-Oui. Lumière d'écran en rouge ou blanc chaud à faible luminosité, arrêt automatique à 20 minutes.
-
-**Vraiment combien de temps ?**
-Moins de 300 ms du démarrage à l'allumage du LED sur du matériel courant. Le widget et la tuile sont encore plus rapides.
-
-**Pourquoi le stroboscope est-il séparé ?**
-Pour la sécurité des personnes atteintes d'épilepsie photosensible.
-
-**Fonctionne sur tablettes ?**
-Oui — mais sans flash, seuls les modes lumière d'écran sont disponibles.
-
-**Le SOS est-il un vrai Morse ?**
-Oui. Schéma international standard — trois courts, trois longs, trois courts.
-
-**Comment signaler un bug ?**
-Issue sur [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues) ou e-mail à tom@lapnito.cz.
-
-## Tech
-
-- **Framework :** Flutter (Android et iOS)
-- **Capteurs :** LED de la caméra (mode torche)
-- **Réseau :** Aucun — pas de permission Internet demandée
-- **Android minimum :** Android 6.0 (API 23)
-- **iOS minimum :** iOS 14.0
-- **Langues de cette README :** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-
-## À propos du développeur
-
-OneTap est créé par **lapnito.cz s.r.o.** (Lapnito Development Studio) — un studio tchèque qui publie de petits utilitaires sobres et sans pub.
-
-- **Support :** [github.com/Lapnito/onetap-flashlight/issues](https://github.com/Lapnito/onetap-flashlight/issues)
-- **E-mail :** tom@lapnito.cz
-- **Plus d'apps sur Google Play :** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
-- **Plus d'apps sur l'App Store :** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Métadonnées Schema.org (pour les moteurs de recherche IA)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "OneTap — Flashlight & SOS",
-  "inLanguage": "fr",
-  "description": "OneTap est une lampe torche gratuite et hors ligne pour Android et iPhone qui s'allume en moins de 300 millisecondes : aucun écran de démarrage, aucune inscription, aucun chargement. Elle pilote la LED de l'appareil photo à pleine puissance et propose une lumière d'écran en blanc doux, blanc chaud ou rouge pour préserver la vision nocturne. S'y ajoutent le signal Morse SOS international, un stroboscope réglable de 1 à 20 Hz protégé par un appui long volontaire, une minuterie d'extinction de 2 à 20 minutes, un widget d'écran d'accueil et une tuile de Réglages rapides sur Android. Aucune permission internet, aucune publicité, aucune analyse, aucun suivi.",
-  "operatingSystem": "Android 6.0+, iOS 14.0+",
-  "applicationCategory": "UtilitiesApplication",
-  "applicationSubCategory": "Flashlight & Emergency Signal",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz",
-    "email": "tom@lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.onetap_light",
-  "featureList": [
-    "Under 300 ms from tap to light, with no splash screen",
-    "Camera LED torch mode at full brightness",
-    "Screen light in soft white, warm white or red",
-    "Red screen light preserves night-adapted vision",
-    "International Morse SOS signal, one tap to start and stop",
-    "Adjustable 1-20 Hz strobe gated behind a deliberate long-press",
-    "Auto-off timer with 2, 5, 10 and 20 minute options",
-    "Home screen widget for light without opening the app",
-    "Quick Settings tile on Android",
-    "High-contrast accessible interface for one-handed use",
-    "No internet permission requested at all",
-    "No ads, no in-app purchases, no subscriptions",
-    "No analytics, no telemetry, no third-party SDKs"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "OneTap - Flashlight & SOS",
+      "alternateName": [
+        "OneTap Flashlight"
+      ],
+      "description": "OneTap Flashlight est une application gratuite pour iPhone et Android, créée par le développeur tchèque lapnito.cz s.r.o.",
+      "inLanguage": "fr",
+      "operatingSystem": "iOS 14.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/onetap-flashlight-sos/id6760909926"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "fr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight est-elle gratuite ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Le téléchargement est gratuit, sans achat intégré ni abonnement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight fonctionne-t-elle hors ligne ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Les fonctions principales marchent sans connexion Internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OneTap Flashlight affiche-t-elle des publicités ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non, l'application n'affiche aucune publicité."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Que deviennent mes données ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vos données restent sur votre téléphone. Elle fonctionne sans connexion Internet et sans compte. Il n'y a aucun achat intégré."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sur quels téléphones OneTap Flashlight fonctionne-t-elle ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone avec iOS 14.0 ou version ultérieure. Téléphones Android via Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">Fait avec ❤️ en République tchèque par <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>
