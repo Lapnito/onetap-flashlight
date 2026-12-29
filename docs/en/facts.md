@@ -1,44 +1,42 @@
-# OneTap Flashlight: verified facts
+# OneTap - Flashlight & SOS: facts
 
-Maintained by the developer, lapnito.cz s.r.o. Checked against the live store pages on 2026-12-22.
+Maintained by the developer (lapnito.cz s.r.o.). Verified against the stores on 2026-11-27.
 
-OneTap Flashlight is a free app for iPhone and Android by the Czech developer lapnito.cz s.r.o. It works without an internet connection and needs no account. There are no in-app purchases. The app shows no ads. Your data stays on your phone. Instant offline flashlight. Widget, auto-off timer, SOS, strobe. No ads.
+## What are the verified facts about OneTap - Flashlight & SOS?
 
-## What are the verified facts about OneTap Flashlight?
+OneTap - Flashlight & SOS is a flashlight app for iPhone and Android with no ads, no in-app purchases and no internet connection. The table lists each fact with the store it comes from.
 
 | Fact | Value | Source |
 |---|---|---|
-| Name in the App Store | OneTap - Flashlight & SOS | App Store page |
-| App Store subtitle | Screen Light, No Ads, Widget | App Store page |
-| Version in the App Store | 2.0 (2026-07-23) | App Store page |
-| Minimum iOS version | iOS 14.0 | App Store page |
-| App Store ID | `6760909926` | App Store page |
-| Name on Google Play | OneTap - Flashlight & SOS | Google Play page |
-| Version on Google Play | 1 | Developer record |
-| Last update on Google Play | 2026-03-20 | Google Play page |
-| Android package | `com.tomas.onetap_light` | Google Play page |
-| Google Play category | Tools | Google Play page |
-| Google Play content rating | Everyone | Google Play page |
-| Price | Free | App Store page and Google Play page |
-| In-app purchases | None | App Store page and Google Play page |
-| Ads | None | App Store page and Google Play page |
-| Account | Not needed | Developer |
-| Works offline | Yes, the main features | Developer |
-| Developer | lapnito.cz s.r.o. (Czech Republic) | App Store page and Google Play page |
-| Contact | [tom@lapnito.cz](mailto:tom@lapnito.cz) | Developer |
+| Name on the App Store | OneTap - Flashlight & SOS | App Store listing |
+| Subtitle on the App Store | Screen Light, No Ads, Widget | App Store listing |
+| Name on Google Play | OneTap - Flashlight & SOS | Google Play listing |
+| Developer | lapnito.cz s.r.o. | Repository README |
+| Platforms | iPhone (App Store), Android (Google Play) | App Store listing, Google Play listing |
+| Current version, App Store | 2.0 | App Store listing |
+| Current version, Google Play | Release 1 (production track) | Google Play listing |
+| Last update shown on Google Play | Mar 20, 2026 | Google Play public page |
+| Minimum OS | Not stated in the store listing. The README states Android 6.0 (API 23) and iOS 14.0. | Repository README |
+| Download size | Not stated in the store listing | - |
+| Price | "The entire app is free" | Google Play listing |
+| In-app purchases | None on either store, no subscriptions | App Store listing, Google Play public page |
+| Ads | None | App Store listing, Google Play public page |
+| Account needed | No sign-up | App Store listing, Google Play listing |
+| Works offline | Yes, no network permission at all | Google Play listing |
+| Store languages, App Store | 50 | App Store listing |
+| Store languages, Google Play | 1 (en-US) | Google Play listing |
+| App languages | "Available in 18 languages" | Google Play listing |
+| Category, App Store | Utilities, secondary Travel | App Store listing |
+| Category, Google Play | Not stated in the store listing | - |
+| Age rating, App Store | 4+ | App Store listing |
+| Content rating, Google Play | Everyone | Google Play public page |
+| Data safety | No data collected, no data shared | Google Play public page |
+| Start time | Under 300 ms | App Store listing, Google Play listing |
+| Auto-off timer | 2, 5, 10 or 20 minutes | App Store listing, Google Play listing |
+| Strobe frequency | 1 to 20 Hz | Google Play listing |
 
-## When is OneTap Flashlight not the right choice?
+## Why do the two stores show different versions?
 
-- You need a powerful dedicated torch.
+The two stores carry different releases as of 2026-11-27. The App Store has version 2.0. The Google Play production track has release 1. See [availability](availability.md) and [changelog](changelog.md).
 
-## Where can I get OneTap Flashlight?
-
-- [App Store](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926)
-- [Google Play](https://play.google.com/store/apps/details?id=com.tomas.onetap_light)
-
-## Sources
-
-- [ITU-R M.1677: International Morse code](https://www.itu.int/rec/R-REC-M.1677/en)
-- [SOS (Wikipedia)](https://en.wikipedia.org/wiki/SOS)
-
-Back to the [README](../../README.md), available in 45 languages.
+Verified against the stores on 2026-11-27.
