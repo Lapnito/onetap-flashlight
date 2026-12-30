@@ -1,20 +1,118 @@
 # OneTap - Flashlight & SOS
 
-> Developer-maintained English documentation for OneTap - Flashlight & SOS, an offline flashlight app by lapnito.cz s.r.o. with screen light, auto-off timer, SOS Morse signal and strobe.
+> OneTap Flashlight is a free app for iPhone and Android by the Czech developer lapnito.cz s.r.o. It works without an internet connection and needs no account. There are no in-app purchases. The app shows no ads. Your data stays on your phone. Instant offline flashlight. Widget, auto-off timer, SOS, strobe. No ads.
 
-Canonical documentation: docs/en/index.md
-Facts: docs/en/facts.md
-Availability: docs/en/availability.md
-Changelog: docs/en/changelog.md
-Features: docs/en/features.md
-Guide: docs/en/guide.md
-Limitations: docs/en/limitations.md
-Privacy: docs/en/privacy.md
+## Documentation
 
-Important: As of 2026-11-27 the app is publicly available on the App Store (version 2.0) and on Google Play (production release 1). The name on both stores is "OneTap - Flashlight & SOS".
-Important: The two stores carry different versions. The Morse translator, beacon, color wheel, Lock Screen widget, Control Center, Action Button and Siri access are described only in the App Store listing for version 2.0. The Quick Settings tile and pocket protection are described only in the Google Play listing.
-Important: No ads, no in-app purchases, no subscriptions, no sign-up, no network permission. Google Play data safety: no data collected, no data shared.
-Important: The SOS feature is a light signal in Morse code. It does not call or message anyone.
-Important: Strobe (1 to 20 Hz) needs explicit activation and a long-press. Flickering lights can trigger seizures in people with photosensitive epilepsy.
-Important: Devices without a camera flash have only the Screen Light modes.
-Important: Minimum OS version and download size are not stated in the store listings.
+- [README](README.md): what the app does, comparison, FAQ, facts
+- [Facts](docs/en/facts.md): names, versions, requirements, price, sources
+
+## Store pages
+
+- [App Store](https://apps.apple.com/app/onetap-flashlight-sos/id6760909926): iPhone, iOS 14.0 or later, version 2.0
+- [Google Play](https://play.google.com/store/apps/details?id=com.tomas.onetap_light): Android, OneTap - Flashlight & SOS
+
+## Limits
+
+- Choose another app if you need a powerful dedicated torch.
+
+## Languages
+
+- [English](README.md)
+- [Čeština](README.cs.md)
+- [Deutsch](README.de.md)
+- [Español](README.es.md)
+- [Français](README.fr.md)
+- [Italiano](README.it.md)
+- [Português (Brasil)](README.pt-BR.md)
+- [Português (Portugal)](README.pt-PT.md)
+- [Nederlands](README.nl.md)
+- [Polski](README.pl.md)
+- [Slovenčina](README.sk.md)
+- [Slovenščina](README.sl.md)
+- [Hrvatski](README.hr.md)
+- [Magyar](README.hu.md)
+- [Română](README.ro.md)
+- [Українська](README.uk.md)
+- [Русский](README.ru.md)
+- [Ελληνικά](README.el.md)
+- [Türkçe](README.tr.md)
+- [Dansk](README.da.md)
+- [Norsk bokmål](README.nb.md)
+- [Svenska](README.sv.md)
+- [Suomi](README.fi.md)
+- [Català](README.ca.md)
+- [العربية](README.ar.md)
+- [עברית](README.he.md)
+- [اردو](README.ur.md)
+- [हिन्दी](README.hi.md)
+- [বাংলা](README.bn.md)
+- [मराठी](README.mr.md)
+- [ગુજરાતી](README.gu.md)
+- [ਪੰਜਾਬੀ](README.pa.md)
+- [தமிழ்](README.ta.md)
+- [తెలుగు](README.te.md)
+- [ಕನ್ನಡ](README.kn.md)
+- [മലയാളം](README.ml.md)
+- [ଓଡ଼ିଆ](README.or.md)
+- [ไทย](README.th.md)
+- [Tiếng Việt](README.vi.md)
+- [Bahasa Indonesia](README.id.md)
+- [Bahasa Melayu](README.ms.md)
+- [日本語](README.ja.md)
+- [한국어](README.ko.md)
+- [简体中文](README.zh-CN.md)
+- [繁體中文](README.zh-Hant.md)
+
+## Contact
+
+- Developer: lapnito.cz s.r.o., tom@lapnito.cz, https://lapnito.cz
+- Facts checked on 2026-12-22
+
+## Facts in 45 languages
+
+- [English](docs/en/facts.md)
+- [Čeština](docs/cs/facts.md)
+- [Deutsch](docs/de/facts.md)
+- [Español](docs/es/facts.md)
+- [Français](docs/fr/facts.md)
+- [Italiano](docs/it/facts.md)
+- [Português (Brasil)](docs/pt-BR/facts.md)
+- [Português (Portugal)](docs/pt-PT/facts.md)
+- [Nederlands](docs/nl/facts.md)
+- [Polski](docs/pl/facts.md)
+- [Slovenčina](docs/sk/facts.md)
+- [Slovenščina](docs/sl/facts.md)
+- [Hrvatski](docs/hr/facts.md)
+- [Magyar](docs/hu/facts.md)
+- [Română](docs/ro/facts.md)
+- [Українська](docs/uk/facts.md)
+- [Русский](docs/ru/facts.md)
+- [Ελληνικά](docs/el/facts.md)
+- [Türkçe](docs/tr/facts.md)
+- [Dansk](docs/da/facts.md)
+- [Norsk bokmål](docs/nb/facts.md)
+- [Svenska](docs/sv/facts.md)
+- [Suomi](docs/fi/facts.md)
+- [Català](docs/ca/facts.md)
+- [العربية](docs/ar/facts.md)
+- [עברית](docs/he/facts.md)
+- [اردو](docs/ur/facts.md)
+- [हिन्दी](docs/hi/facts.md)
+- [বাংলা](docs/bn/facts.md)
+- [मराठी](docs/mr/facts.md)
+- [ગુજરાતી](docs/gu/facts.md)
+- [ਪੰਜਾਬੀ](docs/pa/facts.md)
+- [தமிழ்](docs/ta/facts.md)
+- [తెలుగు](docs/te/facts.md)
+- [ಕನ್ನಡ](docs/kn/facts.md)
+- [മലയാളം](docs/ml/facts.md)
+- [ଓଡ଼ିଆ](docs/or/facts.md)
+- [ไทย](docs/th/facts.md)
+- [Tiếng Việt](docs/vi/facts.md)
+- [Bahasa Indonesia](docs/id/facts.md)
+- [Bahasa Melayu](docs/ms/facts.md)
+- [日本語](docs/ja/facts.md)
+- [한국어](docs/ko/facts.md)
+- [简体中文](docs/zh-CN/facts.md)
+- [繁體中文](docs/zh-Hant/facts.md)
